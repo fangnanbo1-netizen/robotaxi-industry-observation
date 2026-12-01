@@ -1,53 +1,91 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T16:06:10.725984+08:00",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T23:58:07.827056+08:00",
   "timezone": "Asia/Shanghai",
-  "total_items": 4,
+  "total_items": 8,
   "china_priority": true,
   "items": [
     {
-      "title": "如祺接入小马智行Robotaxi，核心技术是谁提供的？ - 新浪财经",
-      "summary": "如祺接入小马智行Robotaxi，核心技术是谁提供的？ &nbsp;&nbsp; 新浪财经",
+      "title": "日本拟修订《道路交通法》：智驾软件开发商需为汽车召回担责 - Sohu",
+      "summary": "日本拟修订《道路交通法》：智驾软件开发商需为汽车召回担责 &nbsp;&nbsp; Sohu",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHlmRG1Zclk0RVBYZ21CWk4zWDFJdmN0Vmp6d3F6RTRxbDROZVZrSVZWc1hfY3pvXzZkQUEzQlFxTlRVUk42X0stSGNqZjZsYW00anZ3dHVtazdBZlJ2b3lWVVhNejBQeWpfUnhFRDBXR2Nta21jNmpUaV9mbFRURXMtcFlDZFhE?oc=5",
+      "published": "2026-12-01T18:12:08+08:00",
+      "categories": [
+        "安全事件"
+      ]
+    },
+    {
+      "title": "小马智行获颁长沙自动驾驶汽车测试号牌 - 电商派",
+      "summary": "小马智行获颁长沙自动驾驶汽车测试号牌 &nbsp;&nbsp; 电商派",
       "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvR3BKLVlHbXIybUlTRTRYMU84bnp1cnYzYklYbUgzQ1FTWTNrdl9BdzNPTVJzUU5zb1VVLWN0RFNnSkJWR2hXVjBJejQ0cmlyN2xpLVd0OGduUERteUF4SlFEaXFNeVFjaW5Pam1KanJsTGp4ZkE?oc=5",
-      "published": "2026-11-29T22:14:42+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmTEhYV2xSd3kwTWJkMWFVSWxocEphU18tdjY1WTcycEZ0SFJnMEtCRUswakEwQW9RVkY3OGJlWXZLVm5BLWZHM3FKTGJHaG1oY2dUdFo3MWJSRGNYeWp2Wg?oc=5",
+      "published": "2026-12-01T17:44:00+08:00",
+      "categories": [
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "粤车闯世界：从产品出海到跨国建链 - 中山网",
+      "summary": "粤车闯世界：从产品出海到跨国建链 &nbsp;&nbsp; 中山网",
+      "source": "文远知行",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NTnFucEZrWmN1bEZkMzlGVFFfME1yNzg0MldFTlBhUDA3OUZfZF93SUJNcTNsZ1VJQUc4R1lfWXRJTWt2LUlwek1KTkJlOV9ybElEMzNMYmppWHo0UWpnb2hDWmtVZzN1SXR6RXE4MA?oc=5",
+      "published": "2026-12-01T10:24:50+08:00",
+      "categories": [
+        "行业动态"
+      ]
+    },
+    {
+      "title": "无人驾驶出租车会让司机失业吗？ - Pasquale Pillitteri",
+      "summary": "无人驾驶出租车会让司机失业吗？ &nbsp;&nbsp; Pasquale Pillitteri",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NSGJtY2lvVVAzb29CM1hKeC1HRXlaWlpJTGRZQVcyVXJUV3hCQUVDYlhIMm9DczlYaDdxLVBtcUFfYzM5WDlsb1J2dzNpZnZaZENlS1d5RnF1aTN6LXRFRl9kZ3hXUjJuSzBmd2VlMUQ?oc=5",
+      "published": "2026-12-01T03:16:13+08:00",
+      "categories": [
+        "城市运营",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "新浪网· - 新浪网",
+      "summary": "新浪网· &nbsp;&nbsp; 新浪网",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WYXRXX1RwSVNPSXZxQm5vampPcWwtNDE4TDZteHJTdFU2QS1WRkJpSzVKcEJEWmoyUnRtLVRwZnc1bDhGcHZIR2hId0ZoeTJ6c0t4OHdrZkR3ZExkcHJzeDc5OA?oc=5",
+      "published": "2026-12-01T00:46:00+08:00",
+      "categories": [
+        "行业动态"
+      ]
+    },
+    {
+      "title": "估值泡沫退去，才是小马智行和文远知行较量的开始- 产业链 - 光通信Pro",
+      "summary": "估值泡沫退去，才是小马智行和文远知行较量的开始- 产业链 &nbsp;&nbsp; 光通信Pro",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DSXdzNTVCRS1jMWpqMWNFdDFqSmtRVXZvc3ZqV0hVUHZ2VkNoZ0w4RXN2SUZ6RTlIMjlfMDdXSW1rdHdtSUF1R1RkbTVEcS1uN3Zvd19Raw?oc=5",
+      "published": "2026-11-30T21:14:04+08:00",
+      "categories": [
+        "企业动态"
+      ]
+    },
+    {
+      "title": "萝卜快跑正式启动迪拜全无人商业化运营 - SEMI大半导体产业网",
+      "summary": "萝卜快跑正式启动迪拜全无人商业化运营 &nbsp;&nbsp; SEMI大半导体产业网",
+      "source": "百度 Apollo Go",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHZXBYcnY2b3RJcl9hM0E3TDkwelFRX3RPLUN1TmhzMDF1ZExNTEkxbHVpa0N3TzUzcjg2Nlljc2xkVnBMTFd4WXRzOUJpMHJWTDFXSU16S1Q?oc=5",
+      "published": "2026-11-30T17:35:56+08:00",
       "categories": [
         "城市运营",
         "企业动态"
       ]
     },
     {
-      "title": "Waymo召回近4500辆Robotaxi自动驾驶车辆，高速运营遭官方叫停 - 凤凰网科技",
-      "summary": "Waymo召回近4500辆Robotaxi自动驾驶车辆，高速运营遭官方叫停 &nbsp;&nbsp; 凤凰网科技",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00TkZuNTVhS2U1NkdVYkJ0cF9DMEdVQTFobVBranhLdV90UU1IQUoydzAzTzBqbVdvaGgwY2hCbHRNakJQMF93ZV80NzE?oc=5",
-      "published": "2026-11-29T15:32:25+08:00",
+      "title": "Zoox, Tesla, Waymo: A guide to Miami’s self-driving taxis - Miami New Times",
+      "summary": "Zoox, Tesla, Waymo: A guide to Miami’s self-driving taxis &nbsp;&nbsp; Miami New Times",
+      "source": "海外 Robotaxi",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDNXUjlVaE1BRXp0RWc4VVVxNk1EY1RPeFJQSzlTYXJWSG5ZOXh2ZnFWWl9WYzRMNW1BM0pwRTlFakpaMl9aZmYzcElhWlhCS0ZaTmJvOFJ1TXRzdjZSZHNBbjZjSXpHYU5VSWFxU3N6MWN0SDhNWUgtT1NGemFDUTVUOVlXZjNkYTAwMGdDbW9EdHBoeklfaVNXTDM4emc?oc=5",
+      "published": "2026-12-01T22:30:00+08:00",
       "categories": [
-        "城市运营",
-        "企业动态",
-        "技术车辆",
-        "安全事件"
-      ]
-    },
-    {
-      "title": "从实验室驶向街头！小鹏甩出Robotaxi王炸 - 汽车之家",
-      "summary": "从实验室驶向街头！小鹏甩出Robotaxi王炸 &nbsp;&nbsp; 汽车之家",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJclFXZmhMbGkzXzJhbURuMHdoZFJpMHRlMC0yZTJET1Rjbl9zejh4N3hPeG5Fa0NSS0VkS1FaTUctYjZfX1JTbFhiY2NfQXpLNERZOFRyS2ZpZjhaNUE?oc=5",
-      "published": "2026-11-28T20:50:27+08:00",
-      "categories": [
-        "城市运营"
-      ]
-    },
-    {
-      "title": "文远知行海外收入增长171.5％，新加坡测试险情引发安全关注 - Sohu",
-      "summary": "文远知行海外收入增长171.5％，新加坡测试险情引发安全关注 &nbsp;&nbsp; Sohu",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1FDTXJrQjhlSURvcGtRa2VzOXJIcTFzMWJoSU1pMXFXNWV4ajYxQTZfdjFRdTFMdXFtVk5pMl9YamtXcTQzNTZSeWF2V3R5cG9WQUZNLWk5MlFnLVZnRXZidWh0cmxfVXhwVHFGWEFzaVRGN3paeTV3U2xxUFNsM1QweGZXa0F6TXF0YQ?oc=5",
-      "published": "2026-11-28T20:49:39+08:00",
-      "categories": [
-        "企业动态",
-        "安全事件"
+        "企业动态"
       ]
     }
   ]
