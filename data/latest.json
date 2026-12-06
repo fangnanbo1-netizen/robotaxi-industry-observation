@@ -1,185 +1,97 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04T09:00:48.259839+08:00",
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T15:23:22.459671+08:00",
   "timezone": "Asia/Shanghai",
-  "total_items": 33,
+  "total_items": 14,
   "china_priority": true,
   "items": [
     {
-      "title": "特斯拉Robotaxi车队累计行驶里程超1609万公里 - 新浪网",
-      "summary": "特斯拉Robotaxi车队累计行驶里程超1609万公里 &nbsp;&nbsp; 新浪网",
+      "title": "对话小马智行楼天城：驯服脱缰的野马，让 AI 自我进化 - 汽车之家",
+      "summary": "对话小马智行楼天城：驯服脱缰的野马，让 AI 自我进化 &nbsp;&nbsp; 汽车之家",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXYkdTZkt3dVpQTGNVMWVUY0hZVzFjbFFVTmRjeXRHdmFPY2oxUm9lcGZQcnVLTUZBVlhLT1RWT0hPeWNMU2N5VDdGS2ktUEpyeUZWYkNybFh5M0hKTGc?oc=5",
+      "published": "2026-12-05T15:57:56+08:00",
+      "categories": [
+        "企业动态"
+      ]
+    },
+    {
+      "title": "奇瑞发布无人出租车战略 计划2030年海外部署10万辆 - 汽车之家",
+      "summary": "奇瑞发布无人出租车战略 计划2030年海外部署10万辆 &nbsp;&nbsp; 汽车之家",
       "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BMGw2b0VXYWVjM1ZzLS10aXM3RU0xR2VtWTZBTXQ3c3puUDZVenJsa2VBcnl4RVJJc3lXNWRfa3NoZ3lDdFdYUWpoQlhEamdHZUItMEpQMTBEWFRGUlhpYldqLUpSdTdiOHZoRWVkU1pPeWRjQmtNM0NEVVlFV0k?oc=5",
-      "published": "2026-12-04T08:52:02+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ESmpmcGl6ZFdHS0wwS2kyT1F3c1oydnBmS3Q0VXJpN2tlRnhCU2RCaEF1VUpaM0RUc25VMW44RVRiZ3ktR0hNeTVRMHVjREFLX29sb3FVSEhNcE44ZWc?oc=5",
+      "published": "2026-12-05T15:50:55+08:00",
       "categories": [
         "城市运营"
       ]
     },
     {
-      "title": "牵手Bolt落子马拉加，小马智行欧洲版图扩至四国 - Sohu",
-      "summary": "牵手Bolt落子马拉加，小马智行欧洲版图扩至四国 &nbsp;&nbsp; Sohu",
+      "title": "​从萨格勒布到马拉加，中国Robotaxi出海路径逐渐清晰 - 汽车之家",
+      "summary": "​从萨格勒布到马拉加，中国Robotaxi出海路径逐渐清晰 &nbsp;&nbsp; 汽车之家",
       "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbFVGWWVhcmZRTVg5Tnp2YjhTTWVpR1hWa3V0d1Eta2NmOXZZN3ZvTWJyeDJqbGdKdEtrWlpqbkFKWENGaDR5bE1wTnFDakdEYnkyQzdOLV9mc1g2WDZLWDNFazhzd1dVNVA3dlcyOV9MVmloR2kxMG9ZaHJ3WEVuZW01eFR6d1Aw?oc=5",
-      "published": "2026-12-03T22:23:08+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "小马智行获长沙自动驾驶测试号牌 - DoNews",
-      "summary": "小马智行获长沙自动驾驶测试号牌 &nbsp;&nbsp; DoNews",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RQ3VWWE5UR0daTnJ3WTNJbVRqY09aNGJDclk5OFlMVnBHOFJqdGo5eGtUWW43MDFSM2c3NXUzUUpMN2Y5RllLaE5Wc2x4S1VJQzJfVzNabE16Z3NZa1E?oc=5",
-      "published": "2026-12-03T21:27:03+08:00",
-      "categories": [
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "小马智行获颁长沙自动驾驶汽车测试号牌，第七代Robotaxi开展L4级路测 - 网通社",
-      "summary": "小马智行获颁长沙自动驾驶汽车测试号牌，第七代Robotaxi开展L4级路测 &nbsp;&nbsp; 网通社",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZalBjYWxwRE9tNTVEUHpHeTNhMnQ0RVVwZU9CeDJjckYxSjBkWHVFa1BlRXc1bnRIVFlod0Y4V2lUZXlUMGdjZnNfWV9rVl9UUjlLZzljeVVxYzg?oc=5",
-      "published": "2026-12-03T21:21:09+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "小马智行获长沙自动驾驶汽车测试号牌，第七代Robotaxi开展L4级路测 - 凤凰网科技",
-      "summary": "小马智行获长沙自动驾驶汽车测试号牌，第七代Robotaxi开展L4级路测 &nbsp;&nbsp; 凤凰网科技",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nZS1XNUVDRDZvZXdHNVlyRHlnNnd3VlJEcmdiXzhfQUMzV18yWUg5Tk5sQ0lmVGY0V2tiTHlKU3VLcG9mQVplNVpqbnA?oc=5",
-      "published": "2026-12-03T21:19:10+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "【小马智行获长沙自动驾驶汽车测试号牌，第七代Robotaxi 开展 L4 级路测】11 月 30 日小马智行获颁长沙自动驾驶测试号牌，第七代Robotaxi 将开展L4 级路测。长沙是全国车路云一体化试点城市，路网场景丰富，小马智行已在多城落地全无人服务，此次落地加速新一 - 新浪网",
-      "summary": "【小马智行获长沙自动驾驶汽车测试号牌，第七代Robotaxi 开展 L4 级路测】11 月 30 日小马智行获颁长沙自动驾驶测试号牌，第七代Robotaxi 将开展L4 级路测。长沙是全国车路云一体化试点城市，路网场景丰富，小马智行已在多城落地全无人服务，此次落地加速新一 &nbsp;&nbsp; 新浪网",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XcHZOQXZ3YkFjLXVVNGZmdVA2eV9tY25GYTBpaDl2cFA5X0w0WDZHMlBDbVFucTlnYklqLVZTc2tRT04zcjdVQ0N5UDZ3MkFiZGl3eVNEZ29EcjZkbWdKdnZiTQ?oc=5",
-      "published": "2026-12-03T21:17:00+08:00",
-      "categories": [
-        "政策监管",
-        "城市运营",
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "小马智行与Bolt及马拉加市政府达成合作 将在西班牙推出Robotaxi服务 - 网通社",
-      "summary": "小马智行与Bolt及马拉加市政府达成合作 将在西班牙推出Robotaxi服务 &nbsp;&nbsp; 网通社",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZQ0hBZWNqQXpwRHZiWFlIOEEwZHhtOEZsVzRONW9ySTM0WncyUjY5ZkNkM1dkUENTYlZ3OWZDemstTnJtTUJlMEhxWURPenJHUDFqUVJoUzlBRGc?oc=5",
-      "published": "2026-12-03T20:19:22+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态",
-        "资本合作"
-      ]
-    },
-    {
-      "title": "小马智行携手Bolt与马拉加市，将推动Robotaxi落地西班牙 - 新浪财经",
-      "summary": "小马智行携手Bolt与马拉加市，将推动Robotaxi落地西班牙 &nbsp;&nbsp; 新浪财经",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ic0hhOFRnRTJyd0dqQzNmTGI4c2tzaFhXUlNHcHdjMl9hOXdIaXAwUm5sd1VXeExpaFNNRnVOSEs4ZnVXdUI1ajlVdTRyYmV2cWVVWlA0WWtITmljNW8wLXRMNTR1Ull4VlN4Zm5NcXlKb1psVkFicg?oc=5",
-      "published": "2026-12-03T18:33:47+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "小马智行携手Bolt在西班牙马拉加落地Robotaxi - www.itsdw.cn",
-      "summary": "小马智行携手Bolt在西班牙马拉加落地Robotaxi &nbsp;&nbsp; www.itsdw.cn",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wNzcydkt5TGZ1cVlsU1p2VXQ5VDB2VEVaNERBREYtNnBhRy10MUNPWEZ4UFI3LW43dV9SOV9JZHRKaW1JcFBZVkM3SGI?oc=5",
-      "published": "2026-12-03T18:21:03+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "小马智行与Bolt将在西班牙马拉加落地Robotaxi - 新浪网",
-      "summary": "小马智行与Bolt将在西班牙马拉加落地Robotaxi &nbsp;&nbsp; 新浪网",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMi0gVBVV95cUxOb3dCdjI2eDAtWFBfT1Zla2wtT2dOZ1NaeHhFenZXczNtWWZBOWdrR1Zock9idnlnakVKZWY1XzR1NWJLRnNOSDFqVWYtNS1MdmxvY0JESWxCNUZkRUpKSHFZMEx2ZERtN2JlanVESDgtOFVENGpUV3BCZnFRUXAwN0FRSm1tbUNMWGx1SnNRQWxiaDhLM0N6eUIwOEY1anVPdW5uUlFta3dWNV9QeXotblpvQnNXdjFXTkszaDlHUXAwRTIyc0tUQ0FiM0owT3gzWjdaUUgwREhfeWhjSjdKVl9hX2hvd1JrNHZnWFN2dlA4MkYzOVNrTndsaTJYOWhrV2tJN09wclRhZDNNVHQyMlJoSnh3MGdhMGZ0VHZMTFJYYXNSVGtMRkdSdEZ1TUsxRWhEY3ViTkR2WHhiclhQbVlIa3E5UXU4MHJkWTFQWlprNTdlem1FNDh5WjV2MHhhZU5UcS1GaWJ0c0ZkSjJ2a3k0a19qcDgzN3V4R2lhN1FxZWgyQzAzNmoxSkJmeFd6ZTVHX2hOMGxJZ043WnJ1dkJnUG55ekk3MS1qTWs1UVFrSnN0OFpEWVNQbzBCVnV5ODdHQy1QcENNQUh0OXRESGNqV0ZNRGx4ZjZOcmtZNjNsX0ZFXy1YRS16aFZQVjNjX2VSdnhVTWdXMjZseUpCelhCYUVEYTJ3MU5mWFdyUmNjTDVfSmZteWtwUDFQc3BTemFBZ3U1VFZUVGFjdmFqbjZNUGNDcXh5T1ZqMkRYc2RJcnZRTDBubjV3alViNDdGcHdPRW9TYzIxNE5tbW5DSEdrYnp5NkstLWc3amU2Rl8yWV83RzJ5a0tJSFI1UTZLbWtJeFZEYlZ0SnNiWmFBNWZYc2hwMkJscmllMzZVOGdiUktGWFZhN0V2Zmh4bDRObGFkeFpPOURPS0hOZUgzQjV5LTU1cmdCcVltUENLbHZYUQ?oc=5",
-      "published": "2026-12-03T17:44:00+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "小马智行携手Bolt与马拉加市，将推动Robotaxi落地西班牙 - 汽车之家",
-      "summary": "小马智行携手Bolt与马拉加市，将推动Robotaxi落地西班牙 &nbsp;&nbsp; 汽车之家",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YYlA3ekljcFRxQnFEV1dfQWFUWjFyWlFDUjJQTkt1WW9pTDNqdUdsNl9JUTdBdlQ3bmlzUzNhbTg5RzhMNXlrb24yYV95QzNna0Z0cHl6dm9vMHM?oc=5",
-      "published": "2026-12-03T14:56:43+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "小马智行与Bolt将在马拉加落地Robotaxi，首批车辆预计在2027年一季度抵达 - Sohu",
-      "summary": "小马智行与Bolt将在马拉加落地Robotaxi，首批车辆预计在2027年一季度抵达 &nbsp;&nbsp; Sohu",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeUF2Q0pLR3o3M1gycFdWS2lySllhclBvblRoQThxY1MzNzFxS3cyS0pOdERLSUJIQzBWSmhGMHZQR0NMRlNRbnBRNkRmSWVPUWFhekE3T1N3NFQwa0E3di1rRktuTnJwSmxxUTA0RHAwM3l3VGRqQXpmY0dfVjRHQmlGNVhmbUNzRndj?oc=5",
-      "published": "2026-12-03T14:45:02+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "小马智行将在西班牙推出Robotaxi服务 车辆明年Q1抵达 - Sohu",
-      "summary": "小马智行将在西班牙推出Robotaxi服务 车辆明年Q1抵达 &nbsp;&nbsp; Sohu",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjhzZUxVSkpQbzdydm5mcldVTUxXbU9XelBIWTFnckFIRjh6UWdvUWJldVllU0tVQ1ZMWVJadURidE1UVGtaazJUTVkwc1VGX1RDTF96cjU4LWlqelRSQy15UjI1bTRxRTFBRlFscjRheXdHMDlvVlZMRHZiTG54eE5iUmZlRTJR?oc=5",
-      "published": "2026-12-03T14:27:08+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "特斯拉Robotaxi车队行驶里程突破1000万英里，奥斯汀服务区扩大56% - Sohu",
-      "summary": "特斯拉Robotaxi车队行驶里程突破1000万英里，奥斯汀服务区扩大56% &nbsp;&nbsp; Sohu",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnNoM3d3QVlNV19yQVJhdnZMcUV6c3phZ0dob09ELURlTmFTdDJmOFBMRzkyVld3T1k5U1BiMXJMZVpNSHoyY29WUmJBT09fUHJTN0hXRzh2cS1FdzZPN1RUdjg3UzQxRzAzek5Fc3lLZElGWVRjUjJWcmRBc0tPbGNKaWQ0Umdx?oc=5",
-      "published": "2026-12-03T13:54:58+08:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sNFpFcEQtbnFJdW9lMTdpRnR3RlRWVUt3S2VjZmZkcEdTVVd0Sm1ZUzdabzRaaEdhS3NjaHJoSFJfRGNVYXNEVFlIcjlqLW5vV0UzN18tUl9OeEZuT2txUm5DSzJsTkdYZFdj?oc=5",
+      "published": "2026-12-05T14:46:18+08:00",
       "categories": [
         "城市运营"
       ]
     },
     {
-      "title": "小马智行联合欧洲出行平台Bolt，推动Robotaxi落地西班牙-证券之星 - 证券之星",
-      "summary": "小马智行联合欧洲出行平台Bolt，推动Robotaxi落地西班牙-证券之星 &nbsp;&nbsp; 证券之星",
+      "title": "运营面积追平Waymo与特斯拉，Robotaxi在广州跑1000平方公里到底有多难？ - Sohu",
+      "summary": "运营面积追平Waymo与特斯拉，Robotaxi在广州跑1000平方公里到底有多难？ &nbsp;&nbsp; Sohu",
       "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmbU5DMkhnMThmMkRqTjV1YWYzTWdSWjE1cGctcVFnT0dMMDllTWszbEVRUGppRVhhcWZtSUlRRU9zbTNnbHJyYkxIdkNacWxFbnh3U1BXNlpaMTJrSHc?oc=5",
-      "published": "2026-12-03T13:43:04+08:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ0xqTUtWeS1OcnpZbEp2YUdQdUt5WFBwRzFETjFlMk9QQmUybTJPZEVvZWs2bUZocEFkZldpNGRiT0hEZmw1MWJ6WVhielN3M3VFaG5CSG91bTVXRzBveW1KQ1piZlc2YnNWdkJhZmtvMHdWNmVIaFdCdV9JUktudVllMk12U1dZNTRIaw?oc=5",
+      "published": "2026-12-05T12:34:32+08:00",
       "categories": [
         "城市运营",
         "企业动态"
       ]
     },
     {
-      "title": "小马智行Robotaxi将落地西班牙，首批车辆2027 年一季度抵达马拉加 - 盖世汽车",
-      "summary": "小马智行Robotaxi将落地西班牙，首批车辆2027 年一季度抵达马拉加 &nbsp;&nbsp; 盖世汽车",
+      "title": "特斯拉奥斯汀再扩区，小马智行在广州千平方公里如何接招？ - 汽车之家",
+      "summary": "特斯拉奥斯汀再扩区，小马智行在广州千平方公里如何接招？ &nbsp;&nbsp; 汽车之家",
       "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93MS1kODd1dDFQQU9zZkRSUFJkT2dCS0xDTzBFVjNQZnVTYjF5azctMmNiMnJYT3VVRWtmak90R25jX01GeUNoMjZkb0NCYXVF?oc=5",
-      "published": "2026-12-03T12:36:05+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0Z0FZaDJDSFhTV283dDZYX2RWTUZVdVkwYnlnRlY3blBVMHpuZ3V5RXFaQTY4LUkyMDdOb053cjhpR2Z1cFdFLWFRclVHWjI4UDAzbldlODFMX2FPd3c?oc=5",
+      "published": "2026-12-05T10:16:21+08:00",
+      "categories": [
+        "企业动态"
+      ]
+    },
+    {
+      "title": "小马智行-W(02026)_小马智行-W怎么样 - 热门讨论 - 雪球",
+      "summary": "小马智行-W(02026)_小马智行-W怎么样 - 热门讨论 &nbsp;&nbsp; 雪球",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9GUURNeW9uQktpYzNyQnVJYWstb0RRb3VqQWs0cjhWVi1hdUJHVVRwdVVwZ1pWb2NoV0FGYXo1d1JYNnpNUVE?oc=5",
+      "published": "2026-12-04T23:32:26+08:00",
+      "categories": [
+        "企业动态"
+      ]
+    },
+    {
+      "title": "行业 | 中国无人出租车的迪拜热战 - 36氪出海",
+      "summary": "行业 | 中国无人出租车的迪拜热战 &nbsp;&nbsp; 36氪出海",
+      "source": "文远知行",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1oSEtPSGNHMGI3aGhYazNxWFQxWlQtcWZkRWY5TDJWb0FRTmxYdjhqclNIN3VUQ1dPQl9WdUdxR1REdmpwd2c?oc=5",
+      "published": "2026-12-04T22:56:05+08:00",
+      "categories": [
+        "城市运营"
+      ]
+    },
+    {
+      "title": "特斯拉Robotaxi累计里程超1609万公里 - 新浪网",
+      "summary": "特斯拉Robotaxi累计里程超1609万公里 &nbsp;&nbsp; 新浪网",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Rcm9teVM0THZXampsaGhKMnNja0JGWGNaUTRTU0N1djV0MFEyTHU5QkFORnN0akhKQTh3OC1PRDRtVGlTcjhiNTNmZkgxN05JaFRIcWc0T05uZzY3M3plX0d3TEo0N2N6STdqY0lZSEJ3Mkk?oc=5",
+      "published": "2026-12-04T22:07:07+08:00",
+      "categories": [
+        "城市运营"
+      ]
+    },
+    {
+      "title": "小马智行获长沙自动驾驶汽车测试号牌，第七代Robotaxi开展L4级路测 - 新浪网",
+      "summary": "小马智行获长沙自动驾驶汽车测试号牌，第七代Robotaxi开展L4级路测 &nbsp;&nbsp; 新浪网",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tck9XV1cyQXJNQzdXaDZURlE5ZUtGQVhFNE8zM18teExZRUZGS203dDhmNi1JdE1RUllrNWlpaXRVdEVfVW1DcWlKR01ocGpKTzRUQ3RFSW9WWWhYRGZqdldiRFhvZHNBTG01RjVfVDN3NGJOZXZrVXppbF9XQQ?oc=5",
+      "published": "2026-12-04T21:52:58+08:00",
       "categories": [
         "城市运营",
         "企业动态",
@@ -187,181 +99,54 @@
       ]
     },
     {
-      "title": "小马智行营收增长亏损扩大，百亿仿真里程难掩新加坡测试险情 - Sohu",
-      "summary": "小马智行营收增长亏损扩大，百亿仿真里程难掩新加坡测试险情 &nbsp;&nbsp; Sohu",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdjhTc2lLT0NDcHlYUzllNk01NXNNcUlJZkQtcnJVek92ZjRFWF9BWEZGYWZQdXoyMjh2WnJyeGZfTUlIbWNsZWtnTG4yd1lVVm5HZi03bG5pck4yTmhBMDdtVUx6ZERBbERPMGRuZDg2azhrYXhNVENVa1R6eWt6cEc0RUFmWnNu?oc=5",
-      "published": "2026-12-03T12:10:00+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "小马智行Robotaxi服务预计明年一季度落地西班牙 - 新浪网",
-      "summary": "小马智行Robotaxi服务预计明年一季度落地西班牙 &nbsp;&nbsp; 新浪网",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95NElaYzdDSXE0M0xZNFdHMkh5djRjdTZWZlNTN1lHc2tqYlcxbl93UFYtdERkblhHNVFQX0NZVE1KcTVmaG5wcDl4WQ?oc=5",
-      "published": "2026-12-03T11:40:23+08:00",
+      "title": "吉利无人驾驶出租车Robotaxi来了，无方向盘无踏板，你敢坐吗？ - 汽车之家",
+      "summary": "吉利无人驾驶出租车Robotaxi来了，无方向盘无踏板，你敢坐吗？ &nbsp;&nbsp; 汽车之家",
+      "source": "中国 Robotaxi",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hT2RMMWZCSG1nTE9YcDdpOGVXTHJsQU1qeC1oNU1IM2hfY1hPaElqeXNtZFgxWlRFMk9QV05CbXF6dGNjLV9yM05hME5rczNwc1RfS3lhbnY0TnJ6QWc?oc=5",
+      "published": "2026-12-04T20:19:09+08:00",
       "categories": [
         "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "Waymo面向青少年无人驾驶出租车服务拓展至八个城市 - Sohu",
-      "summary": "Waymo面向青少年无人驾驶出租车服务拓展至八个城市 &nbsp;&nbsp; Sohu",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNy1zZTRQYkxNcDZxTWpXTnRjd0U3UjVrSl9aTDExMkVFM2FFbzJCMmUwelBKanpNQ2gzQUVRaEZURXE5M0FDb0RPWHZUd3hFYW9kZEM0RXNUUnd0SDBhY1RiYUJQLVZRSEZMU1Zjc3BON0wtSkJ1TnJKcEhkb3Q4S3VDQk1WLUtM?oc=5",
-      "published": "2026-12-03T11:32:32+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态",
         "技术车辆"
       ]
     },
     {
-      "title": "小马智行第七代Robotaxi长沙开测 - 汽车之家",
-      "summary": "小马智行第七代Robotaxi长沙开测 &nbsp;&nbsp; 汽车之家",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWYU1mRy1rUG1PRlFJTmFYZEpKR2hTeTlUeDdTX1ZzVHVSUk1yN3pWa2swalNpdWVINU9kR2RtUE5ReU1lTVZfWkxzVklqY3B5TGJRR0Q3NG9FdUdJZlE?oc=5",
-      "published": "2026-12-03T11:11:58+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "赋能物理AI：氮化镓加速进入人形机器人、Robotaxi与无人机 - CSDN",
-      "summary": "赋能物理AI：氮化镓加速进入人形机器人、Robotaxi与无人机 &nbsp;&nbsp; CSDN",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlYy1QNFBzOW11a3A2ejVNNlgyck5yb1gwbUVoME5DYVBEbVFpdTl1ZTUzaVNrQzlUb3dHd0tmazZVNWhkZjdZbXRfYXl3ZTBfNDdCcW9WdzhkY25UUkE?oc=5",
-      "published": "2026-12-03T10:34:18+08:00",
-      "categories": [
-        "城市运营"
-      ]
-    },
-    {
-      "title": "特斯拉Robotaxi里程破1000万英里 奥斯汀扩容56% - www.itsdw.cn",
-      "summary": "特斯拉Robotaxi里程破1000万英里 奥斯汀扩容56% &nbsp;&nbsp; www.itsdw.cn",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aMEVBUkJUUFFPckRocEdvZjF1MTl0akV3OTR4RmRwSzNoVzJHZWt3T1puS2NCd1V3ejViMlpzclE0TWE2UzFHSHYxNnU?oc=5",
-      "published": "2026-12-03T07:55:41+08:00",
-      "categories": [
-        "城市运营"
-      ]
-    },
-    {
-      "title": "特斯拉Robotaxi车队行驶里程突破1000万英里，奥斯汀服务区扩大56% - 凤凰网科技",
-      "summary": "特斯拉Robotaxi车队行驶里程突破1000万英里，奥斯汀服务区扩大56% &nbsp;&nbsp; 凤凰网科技",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aU1hzMWc2MlZOYXBnZ05ORExKaFhCMnRjLWVzZl9uVzJxNDJoSHhySkRQUUxxMDV0ZFV3Umh5VGdGNnlPcUdCYW9Jd3o?oc=5",
-      "published": "2026-12-03T07:19:59+08:00",
-      "categories": [
-        "城市运营"
-      ]
-    },
-    {
-      "title": "小马智行将在西班牙马拉加落地Robotaxi，超4000辆出海计划再落一子 - 新快网",
-      "summary": "小马智行将在西班牙马拉加落地Robotaxi，超4000辆出海计划再落一子 &nbsp;&nbsp; 新快网",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IMlRydkhTOTB0RlFsZ2YxeG9nbGpxYWJlU1E3eFZsSGtZdy12a0dLeUNBYlpOVS03V3Q3d2NYZmhRVDdyR1NSM29WMmdLTVZKem9HVElR?oc=5",
-      "published": "2026-12-02T20:21:00+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "小马智行拿到长沙牌照，第七代车开始路测 - 汽车之家",
-      "summary": "小马智行拿到长沙牌照，第七代车开始路测 &nbsp;&nbsp; 汽车之家",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5NHFPZXNMY2RIdVVvY05KZV9TZnJZaDBvTnN1WGhIVzd3SlpFUnBYODVTeUQtZFprMlROblZVWTBmRjNXS2JiemwtUWp4c28yLVJ5MFZfNHBLak85Mnc?oc=5",
-      "published": "2026-12-02T18:37:25+08:00",
-      "categories": [
-        "政策监管",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "20 个城市4 万辆车小马智行的下一关在哪 - 手机新浪网",
-      "summary": "20 个城市4 万辆车小马智行的下一关在哪 &nbsp;&nbsp; 手机新浪网",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0VmFRSFJ5UWk4Qm0tNC1fMGFYVHJwTTlUMUFCYWtpbHBOMzJXeDRzb3d5YWJkZS13OFljSlZKdkYtOGNrbzd3a3MyUzNzcGxUMkxKSEpXdmUyMGxSYVktU3llZ2plMjRBcDdpMWp2YlRzZw?oc=5",
-      "published": "2026-12-02T14:41:42+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "20 个城市4 万辆车小马智行的下一关在哪 - Sohu",
-      "summary": "20 个城市4 万辆车小马智行的下一关在哪 &nbsp;&nbsp; Sohu",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV21IZVF3TGNOQjQ2STJMTnhxN2xYdzU0RUx2MzBHdkFoQVU3SWJ5eWZoSE1KYWpZVVlJdWtsZzNsMDlVbmU3LWtnUkV0NHpjRXlJWkxZbnk0aDNqTXRZRUxRWEs5b3VIMkhsMzFtZ0JCTXhWeGlsMDNjUF9UeWlmUWowaG9IZ1J6eGRJRQ?oc=5",
-      "published": "2026-12-02T13:49:06+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "小马智行长沙获L4路测牌，广州覆盖超1000平方公里 - 汽车之家",
-      "summary": "小马智行长沙获L4路测牌，广州覆盖超1000平方公里 &nbsp;&nbsp; 汽车之家",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UTm9QYUFqMlNNMlhST0RTM0p0UVY3NXhaSTh4aW9iX3prRnFTNE4xQmRTWnNfWTNyelhEZmk0NVR6d0g3SzdrbGhyV2xNdU52MUhTeFh0S0xtRGM?oc=5",
-      "published": "2026-12-02T12:38:43+08:00",
+      "title": "滴滴自动驾驶宣布将获得MUTUA战略投资 - 电商派",
+      "summary": "滴滴自动驾驶宣布将获得MUTUA战略投资 &nbsp;&nbsp; 电商派",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByVFJkZ3RFb3NTQldNOHdyeXlJLXltOGRpam1LbWprOWlRanBSMHhmellDMThFRVplZGtDOHJDZFVkOVR0ZjJIOWhscGI4Q21PcHRScEJzQXhtbnVETUF5VQ?oc=5",
+      "published": "2026-12-04T17:08:00+08:00",
       "categories": [
         "企业动态",
+        "资本合作",
         "技术车辆"
       ]
     },
     {
-      "title": "小马智行-W盘中跌超5%，获长沙测试号牌，Robotaxi加速出海与运营 - caiwennews.com",
-      "summary": "小马智行-W盘中跌超5%，获长沙测试号牌，Robotaxi加速出海与运营 &nbsp;&nbsp; caiwennews.com",
+      "title": "小马智行的黎明静悄悄 - 汽车之家",
+      "summary": "小马智行的黎明静悄悄 &nbsp;&nbsp; 汽车之家",
       "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tcEtLSG43WXhFTFB3cDhRSmVFV0dNaEdOQmowNGdNOGFtdFdyY1RMUVpVSnZhYXZyZUdsek1ELUVxem5PNzZLRWlwcHdUTHd0ZkQyNjFoVm5ETUNO?oc=5",
-      "published": "2026-12-02T11:09:34+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BaGRxUm13TkZUckRndnRuSVN6S0FSXzJPQmwxTWRpU05rNHVhQVdhMnRhSGVZSXhtTWp4aXNlOEE3SlNPQ3N5NmVaSUZrNTJ1NmU2Wk9nVXZJTjQ?oc=5",
+      "published": "2026-12-04T16:40:46+08:00",
       "categories": [
-        "城市运营",
         "企业动态"
       ]
     },
     {
-      "title": "Waymo Is Opens Its Robotaxi App To More Teens As Tesla, Zoox Race To Scale - Alphabet (NASDAQ:GOOGL) - Benzinga",
-      "summary": "Waymo Is Opens Its Robotaxi App To More Teens As Tesla, Zoox Race To Scale - Alphabet (NASDAQ:GOOGL) &nbsp;&nbsp; Benzinga",
+      "title": "小马智行的黎明静悄悄 - 新浪网",
+      "summary": "小马智行的黎明静悄悄 &nbsp;&nbsp; 新浪网",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQm5rSTZ0WDYwV3BQbmF3ZjVFYmtNLUJDM29KVDBOSUQwdFRUampodWxVbWMtR1V6dVBfSm9lTnFoWGZiYTVNdWVYc0FPLTB3aDBhWGhtVE5YVmpWS0VoZm5Wc3RFRlZiQWkwUkZISHI?oc=5",
+      "published": "2026-12-04T16:15:00+08:00",
+      "categories": [
+        "企业动态"
+      ]
+    },
+    {
+      "title": "Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote - Teslarati",
+      "summary": "Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote &nbsp;&nbsp; Teslarati",
       "source": "海外 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcDE4YWpVblh1T1BqdlJQbG85S05ibnFBRF9aTklma2lJNmRYbkxyaXktc2o5YkNaYVpnZHJiYU4xWnRhYndGMlpTZXlmT2t1UVBOM0ZHWGJNdE9Td1NLVGlaZ2xJdlRoU0lZd2NMWVMtRkVWVjdJR0tiWnpUOW9sS3pHcVA0NXBsSlM3WlVQeVVCdXNvZmtFaUtzTDRDZHQwZDVaVi1BSDNwYmdfU1BQRl9OWHQ3a2lMNHJ2Z2JFajBfbGNjSWxfWFBYZ0MzcEk?oc=5",
-      "published": "2026-12-04T02:06:35+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "Tesla Cybercab Miami: Dec. 10 Launch vs Waymo, Zoox - shattered.io",
-      "summary": "Tesla Cybercab Miami: Dec. 10 Launch vs Waymo, Zoox &nbsp;&nbsp; shattered.io",
-      "source": "海外 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeHU5OVlVb1EyeVFGUG43RG9lS0ZYYzNPY3VVOHFhb0JleE5oS0V3ai01LVkzOHpQT3JBT0NPdU0tUnBuVGJPMm56elBxVHNwck9TQjc0SkctanBCSHczbGV4LThBMnpkZXpSZEpUeVBKSkNEa3Y1YktGTzhNTHY2d1pPc0JvMjV1SDk1REJXTjg5bGkxM0Vv?oc=5",
-      "published": "2026-12-03T18:40:30+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "Tesla Sends Steering-Wheel-Free Cybercab Into Miami as Robotaxi Race With Waymo, Zoox Heats Up - BigGo Finance",
-      "summary": "Tesla Sends Steering-Wheel-Free Cybercab Into Miami as Robotaxi Race With Waymo, Zoox Heats Up &nbsp;&nbsp; BigGo Finance",
-      "source": "海外 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yZXExM3FYN3gxaUJ3WlF1VUlZOTROckVkbVRZSUdDU25kRW1fSEFsU0FlLTh2RlRDVjBFZ1A0LTFPcGx6R3k4V2VoWWtsaWRwekNCN0Q3azU0ejJZM0lYSXpKMnNHaUY5X2RGMGU1eGVkeVVnRFE?oc=5",
-      "published": "2026-12-03T16:45:00+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "Tesla, Waymo and Zoox Face Off in Miami's Robotaxi Race - Dosya Haber",
-      "summary": "Tesla, Waymo and Zoox Face Off in Miami's Robotaxi Race &nbsp;&nbsp; Dosya Haber",
-      "source": "海外 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWFhVX2ZIS0I1SkFqTnhFY0NGVWVmN2lXRHY3OVpGSHhQZWR3NzlkYzkxdmpBMGpUWURPY3doYVd3bFAwZ3daNnBjUkM4d0o1SmhMdlhMQU04RG1nZ0F2NkJTek5UaXBEZFowam1KaTdibmZTdEFWNjVvM3IySkppNXBmX2dSMDJtV2JCUWFfVnFmX0pNS1Jza0o4Sk01dw?oc=5",
-      "published": "2026-12-03T04:46:58+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ3ZacVkxQnAzcWxQc3NFZE9FMmozUUdHLVJEUFVfZ2pERS0weGF6a09DRGF0a1JIRnd6RmUxaDIxNnRXU2ZiaHhKT0NUUExCQ3QtYWJxbmhtY1REWTRBbGNlWXVGcDBqekhvUXJ3VXUyVXUydGU0N0tnZ2NxWkNNbUNSeUhMSXJJclcxVjBJYTRFdkpjeGEwRDZTMlUwOFdOckdBZ2RyVnJJR0tzeEVnbHZGakpqY1M0?oc=5",
+      "published": "2026-12-06T04:53:21+08:00",
       "categories": [
         "城市运营",
         "企业动态"
