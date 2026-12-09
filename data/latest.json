@@ -1,10 +1,71 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T18:52:22.957923+08:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T19:10:24.379910+08:00",
   "timezone": "Asia/Shanghai",
-  "total_items": 13,
+  "total_items": 12,
   "china_priority": true,
   "items": [
+    {
+      "title": "文远知行正式发布新一代世界模型WeRide GENESIS 2.0 - 证券日报",
+      "summary": "文远知行正式发布新一代世界模型WeRide GENESIS 2.0 &nbsp;&nbsp; 证券日报",
+      "source": "文远知行",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FdzdlNDkybnRnQ193WkRQUTJjbjZ6MTZSNXJ6VEthNEtQYmYzTHhGd2ExekRSUzJwNjlJSmFBSHpsVmE5ZURfVVB1V1FCTkR4MHJ5Ynp6Wi1Sb0VKRUd6N213MzFoUHh0dk5LTTRHZw?oc=5",
+      "published": "2026-12-09T16:55:00+08:00",
+      "categories": [
+        "企业动态"
+      ]
+    },
+    {
+      "title": "欧洲的Robotaxi，被困在慢车道 - 汽车之家",
+      "summary": "欧洲的Robotaxi，被困在慢车道 &nbsp;&nbsp; 汽车之家",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XbUtkaWRvMTEwTDVmNmhhSlNvWWl5ZS1fSENLLTltelo5ZU1KOVljRHBOU0luQVdQdTNrMEJmNERNWXFUTVBCeEcteExKRWVPM2JfNXdPRHB1NEE?oc=5",
+      "published": "2026-12-09T15:19:59+08:00",
+      "categories": [
+        "城市运营"
+      ]
+    },
+    {
+      "title": "“小鹏悠游”落地，Robotaxi再迎“新军” - 汽车之家",
+      "summary": "“小鹏悠游”落地，Robotaxi再迎“新军” &nbsp;&nbsp; 汽车之家",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9obnIxZjZCa0JSalJRVjhYeGRDNVJkaG01cGZzLTF2MVNaTURXTkNIMjYteldBUEhieGhURnlueUJWeGFmNVJHck5peEw5b1l6cmtoUV84VGZqT2c?oc=5",
+      "published": "2026-12-09T14:03:29+08:00",
+      "categories": [
+        "城市运营"
+      ]
+    },
+    {
+      "title": "小鹏悠游开放，Robotaxi再添变量 - 汽车之家",
+      "summary": "小鹏悠游开放，Robotaxi再添变量 &nbsp;&nbsp; 汽车之家",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wakFrbnoyeHVFck1TajhtNWFlN0RPRnZIeFBWSlE4N2h6VENrc2JUaXpmakN3bEJiaTVYV3QtdXVhLU5hTXgzTWJkSksyS05pNUZSZnZwTjNhSkpjWUE?oc=5",
+      "published": "2026-12-08T19:00:00+08:00",
+      "categories": [
+        "城市运营"
+      ]
+    },
+    {
+      "title": "小马智行-W(02026)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "summary": "小马智行-W(02026)股票股价_股价行情_讨论_资讯_财报_数据报告 &nbsp;&nbsp; 雪球",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1KRExGY19CZW1LSXBnZGpGQ3A1NE8zZndyVEl3TGNtZ1ZmdVFFVVJfQk9HSHB3bFUzbFlrTGNrV3Y1Yktn?oc=5",
+      "published": "2026-12-08T17:41:55+08:00",
+      "categories": [
+        "企业动态"
+      ]
+    },
+    {
+      "title": "小马智行Q3营收创新高，Robotaxi挑大梁 - 汽车之家",
+      "summary": "小马智行Q3营收创新高，Robotaxi挑大梁 &nbsp;&nbsp; 汽车之家",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uMTlLcEFTMV9sUzJSZGRPdG5FUzRtRkdROFh0d2ZRSHZjdWUyUm5qMllEVzhMR2YtcW1JeXFka3pmeTRjSjdSbU9tWXFmTVpRN0JoakVweHZzVzRqaXc?oc=5",
+      "published": "2026-12-08T17:16:35+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态"
+      ]
+    },
     {
       "title": "自动驾驶路测里程落后中美数亿公里，韩国能否汇集各方数据迎头赶上？ : 财经新闻 - 韩民族日报",
       "summary": "自动驾驶路测里程落后中美数亿公里，韩国能否汇集各方数据迎头赶上？ : 财经新闻 &nbsp;&nbsp; 韩民族日报",
@@ -19,7 +80,7 @@
       "title": "小马智行牵手Bolt，四国多城织网出海 - 汽车之家",
       "summary": "小马智行牵手Bolt，四国多城织网出海 &nbsp;&nbsp; 汽车之家",
       "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KazdpMi1zcUF3SEM0b01NalN1NEhHMlJ4WmxFTzVsRVk1S2hmVk01c2ZXdFNoZ08yZkFoa1kwVXRyTE9Va2VRbFJxR3VLX0I2eXV5cGwwNjJlSWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KdWxOVG91MkttRVVELWl6ck44a3RLS2QtbTJQUkJ5MWlJdVYyQ05ZRk4yZWY5Q3BTZkk2UUo3SGFGTDZSUTRDbG9RcVU5Zy04d1lkSEF6azNfM1FhQVE?oc=5",
       "published": "2026-12-08T14:57:45+08:00",
       "categories": [
         "企业动态"
@@ -31,6 +92,16 @@
       "source": "小马智行",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9weG9DeTM2c1NCb19QYWJ4LUgtN1lUby1vYnY5REVIYWpFWG1tWklzbTZlN1ZiYTRJQ3BaYzZrTjJfUkVCSGM4RUUxZVNiWG5TLUMtMDdBWHZSdkU?oc=5",
       "published": "2026-12-08T13:20:04+08:00",
+      "categories": [
+        "企业动态"
+      ]
+    },
+    {
+      "title": "对话小马智行楼天城：驯服脱缰的野马，让 AI 自我进化 - 汽车之家",
+      "summary": "对话小马智行楼天城：驯服脱缰的野马，让 AI 自我进化 &nbsp;&nbsp; 汽车之家",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXYkdTZkt3dVpQTGNVMWVUY0hZVzFjbFFVTmRjeXRHdmFPY2oxUm9lcGZQcnVLTUZBVlhLT1RWT0hPeWNMU2N5VDdGS2ktUEpyeUZWYkNybFh5M0hKTGc?oc=5",
+      "published": "2026-12-08T13:00:19+08:00",
       "categories": [
         "企业动态"
       ]
@@ -56,93 +127,6 @@
         "企业动态",
         "资本合作",
         "技术车辆"
-      ]
-    },
-    {
-      "title": "欧洲首例全无人 Robotaxi 启动载客测试：小马智行、极狐参与，车内不设安全员 - 新浪财经_金融信息服务商",
-      "summary": "欧洲首例全无人 Robotaxi 启动载客测试：小马智行、极狐参与，车内不设安全员 &nbsp;&nbsp; 新浪财经_金融信息服务商",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IQko3ZlE1UktDNlA1QlJ3TS1DOFlaeDB6S09hVjd4S2FlOHRpU1k0ZVFfdGg1VHZOb01CMExmOVEwOFZkUDlXQVZmdjdYQ2IxXzlRVUVQZ1ZfSGRmSXpGRnJ4UWJTR2xsdDdXZkFOUlB6UG9ha19STzZuUU44TTA?oc=5",
-      "published": "2026-12-07T13:07:52+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态",
-        "安全事件"
-      ]
-    },
-    {
-      "title": "Alphabet的Waymo无人驾驶出租车推广步伐放缓 - 华尔街日报中文网",
-      "summary": "Alphabet的Waymo无人驾驶出租车推广步伐放缓 &nbsp;&nbsp; 华尔街日报中文网",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbG44bVVoZzlYQ0pqUlBhQnRyR2MtVmZhVjZDN2tJTGVKeHVCbVQzYS02ZjIyOVIteHpJN19LNl9TQUxjam9vUDNERGVEUDE2c3Q5eWp6SDhGTEl6VWhINkVIcm1pOWxOTkVDNWJWTVE4djMwTTZwUzBzbWhBWTZLcFZZdFAxUQ?oc=5",
-      "published": "2026-12-07T10:43:19+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "加速新一线城市布局 小马智行获颁长沙自动驾驶汽车测试号牌 - 中国商用汽车网",
-      "summary": "加速新一线城市布局 小马智行获颁长沙自动驾驶汽车测试号牌 &nbsp;&nbsp; 中国商用汽车网",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IaGRZdEc0bFRJX1R4RE0xdkluak1feUNUYi1YLXZMWkFPRlFHUmpkZkg1TFJFWmJPRTh2RXk1MUhObGJjS2VHTGczanBHYVVhMm04akZnNG1HcFJPUEc1RA?oc=5",
-      "published": "2026-12-07T08:59:00+08:00",
-      "categories": [
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "​从萨格勒布到马拉加，中国Robotaxi 出海路径逐渐清晰 - 盖世汽车",
-      "summary": "​从萨格勒布到马拉加，中国Robotaxi 出海路径逐渐清晰 &nbsp;&nbsp; 盖世汽车",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQ2JKZnFoc2RKZm9QbVhFaENTZkhDMUNaTFV6ZVZxTDFRU0NPM3Ryd21IeHVZb3ZoYWtkY0F5bGF1UjFadUhGNlE2SzlfZ2Nq?oc=5",
-      "published": "2026-12-07T08:58:24+08:00",
-      "categories": [
-        "城市运营"
-      ]
-    },
-    {
-      "title": "小马智行的Robotaxi驶入马拉加，清华土木出身彭军联手姚班“编程大神”出海 - 腾讯新闻",
-      "summary": "小马智行的Robotaxi驶入马拉加，清华土木出身彭军联手姚班“编程大神”出海 &nbsp;&nbsp; 腾讯新闻",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80d28xX3plR0xZQ3puZjU5ai1nMk9FbFlGLW1kN0RSa1RTZHFpZmRTVFZReUVKYjd4VjY3YVdKa3g3VC1jdWNhUmJaTGQydHhvMEZpN2Fn?oc=5",
-      "published": "2026-12-07T08:35:21+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "新浪网· - 新浪网",
-      "summary": "新浪网· &nbsp;&nbsp; 新浪网",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IR01MVWk2YmR6M3JWNC16eWxxT1ViMi1sLWtRcEt4bXYyNUlzeXYwc3NqdTN4ZkNnbVFtUmhVSUZSeE14dWl0Zy0tSERyODNCLXdDTGlJMFNPbzNUWllHS1RsZw?oc=5",
-      "published": "2026-12-07T08:27:00+08:00",
-      "categories": [
-        "行业动态"
-      ]
-    },
-    {
-      "title": "小鹏悠游Robotaxi本月对公众开放 已获L4示范运营资质 - www.itsdw.cn",
-      "summary": "小鹏悠游Robotaxi本月对公众开放 已获L4示范运营资质 &nbsp;&nbsp; www.itsdw.cn",
-      "source": "滴滴 自动驾驶",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KRGRLanVhczc1bDJOYjhxWmNzT3plSHc2cUdiczltcDZsUTh3eDVTNzNnZ3BYZFdNVTUtMC1CdENSTWpVMk5lcnV3SzE?oc=5",
-      "published": "2026-12-06T19:10:31+08:00",
-      "categories": [
-        "城市运营",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "Tesla, Waymo and Zoox Get Path to Driverless Airport Rides in California - Electric Vehicles",
-      "summary": "Tesla, Waymo and Zoox Get Path to Driverless Airport Rides in California &nbsp;&nbsp; Electric Vehicles",
-      "source": "海外 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0RHYnA2cTZXaFNtNmNIVGFVcXVJQkZuQy12Z2tLeHpndGM3NEh3N3dnM3lwZGc1SkZ1cEkzZkhFRzJHcmdTNUpLTGNsVzlwZEZqQ0N3MGcxaWRQSnRfUHlpOElsQXVaZzV2VGJJTFNoN2VucVBIUHlfLWdSZVFnZEEtRE43eFB0T2tkODhEZUpSX3hOSVlXcmxPcjFUOXh4S0NfXzMzc2ZmQQ?oc=5",
-      "published": "2026-12-06T23:14:00+08:00",
-      "categories": [
-        "企业动态"
       ]
     }
   ]
