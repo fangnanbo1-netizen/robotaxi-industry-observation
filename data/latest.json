@@ -1,19 +1,152 @@
 {
-  "date": "2026-12-10",
-  "updated_at": "2026-12-10T22:21:06.446160+08:00",
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T22:57:02.049962+08:00",
   "timezone": "Asia/Shanghai",
-  "total_items": 22,
+  "total_items": 29,
   "china_priority": true,
   "items": [
     {
-      "title": "文远知行发布升级版Robobus LQR，超2000 TOPS算力搭载L4级纯无人驾驶方案 - 网通社",
-      "summary": "文远知行发布升级版Robobus LQR，超2000 TOPS算力搭载L4级纯无人驾驶方案 &nbsp;&nbsp; 网通社",
+      "title": "富国银行下调优步与LYFT Inc评级，警告特斯拉及Waymo自动驾驶出租车威胁美国网约车市场提供者Investing.com - 英为财情 Investing.com",
+      "summary": "富国银行下调优步与LYFT Inc评级，警告特斯拉及Waymo自动驾驶出租车威胁美国网约车市场提供者Investing.com &nbsp;&nbsp; 英为财情 Investing.com",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12U28yOEFIa1ZXVnMzUldfR2FsUThzd3RZT1Z4Q3VNQ1B1UjFSQlNsbDRhSGl3ZDB6VVZxZlBTQkJpWjROaUlXWmVlRkpqeFlucXpUZ29UUzNVXzJIaDc3S0FHVGd3c05nU3p1WGtyMHE?oc=5",
+      "published": "2026-12-11T21:01:00+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "文远知行发布WeRide GENESIS 2.0世界模型，L4 Robotaxi适配周期缩至最快3个月 - 网通社",
+      "summary": "文远知行发布WeRide GENESIS 2.0世界模型，L4 Robotaxi适配周期缩至最快3个月 &nbsp;&nbsp; 网通社",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KLUIyaFhEQ2E4ZEVpcjVNSEFzekRuRGF4LWpORldTeEtRLVV2RlNpQ0FSWkxxdEFiYnFJRXNsbk9HQ05td0tFNi14dDB4cFlaVW1Vcm1WNjJ0RVE?oc=5",
+      "published": "2026-12-11T18:21:10+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "【券商聚焦】华鑫证券：文远知行海外Robotaxi加速扩张 经营亏损收窄 - Moomoo",
+      "summary": "【券商聚焦】华鑫证券：文远知行海外Robotaxi加速扩张 经营亏损收窄 &nbsp;&nbsp; Moomoo",
       "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iYWJhaEk5SWlHNG50M1M5OEZTdmpvdXQ0Q25aWW1aZ2pjZEp4V0gwLTRONUJiQ2IyWXFybnhMZHpUNmhUV2IxdVJNU2dGazd1clRrY1hNVVdJbUE?oc=5",
-      "published": "2026-12-10T19:29:10+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXZLdzdkem5UdE5DSnlOQnY5ak1QWERuVDhVM1h0cVE1aHVjWE1QR1pueWdEeGhMMVpRYmVlUDdSbmFHc2hwRGktTFZYZ3gwVnZFWVlnekxsckxKY3dRdzBBY3Z6Z0R4S1FubkNMcm5BSlB1SFdaUXpsMWlreWl3S1Z1cWQxQTl2NDlXUDkzV1p3UTFaeHlUUE9CTlJfOTIzdVBBSjBQcndOLVJ1dGg3X0xjSkI5SWt2bzNEQldUUXlVSGs4OTNRUTRIQ253cmFzOWdhVW1n?oc=5",
+      "published": "2026-12-11T16:20:34+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态"
+      ]
+    },
+    {
+      "title": "滴滴自动驾驶换品牌沃芽 标识分批更新 - 微博",
+      "summary": "滴滴自动驾驶换品牌沃芽 标识分批更新 &nbsp;&nbsp; 微博",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnA1dTRIdThCZmNlQ2RWQnpUaE5Mam9Hc1RYQ1ZVRXo1RU9pR3lhaHpyUGFBeTRXNC1pbl9mZFB3SmZPRjBUd3NlSzN4ejkwd184OWxXdUJJckV0RG84OHMtcHFJb2U0Ui0wUTlaV2otZHFNRlJmT2g1eGN6TmxWQzZzbw?oc=5",
+      "published": "2026-12-11T16:20:19+08:00",
       "categories": [
         "企业动态",
         "技术车辆"
+      ]
+    },
+    {
+      "title": "滴滴自动驾驶新品牌“沃芽”启用 - 汽车之家",
+      "summary": "滴滴自动驾驶新品牌“沃芽”启用 &nbsp;&nbsp; 汽车之家",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54T0p6c2dFZjFkTzJNa25jWnZEQ2lILXR6ZHVuaHJxSmgxUHBrZEg5bzBSV2hRbFNTbjVveTdBTzhCeFFQME5hU21VSUhiSTVERlhoYVZCUWE4N0U?oc=5",
+      "published": "2026-12-11T15:01:15+08:00",
+      "categories": [
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "滴滴自动驾驶启用新品牌，Robotaxi驶入新阶段 - Sohu",
+      "summary": "滴滴自动驾驶启用新品牌，Robotaxi驶入新阶段 &nbsp;&nbsp; Sohu",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTmxNMzU0RkJ5OTg2R0RsaC16aVhLQzlYYWRvbFpnYjRsV3pubHVmdHpmQktkUUtrNENlanBFak9KQzZzZGl3azFNakFqa251ZkVMdThPTWJJd0tITmtmX25mQkR1QkZlZ0NobXJhZHdZclBWMHM5eV8zNDNFZlVwWnJSOGMwcC14?oc=5",
+      "published": "2026-12-11T13:04:55+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "滴滴自动驾驶启用新品牌“沃芽”，L4全栈方案Robotaxi加速品牌化 - 网通社",
+      "summary": "滴滴自动驾驶启用新品牌“沃芽”，L4全栈方案Robotaxi加速品牌化 &nbsp;&nbsp; 网通社",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PVDJNUl95WlBUczhXVkpFbU9mNHczaXB4ZFNTc0txRUV5SEZVZGJmSW9JcEVER1RxVXpBRFFjcXNqZW1MazJUNXJhUWxQNE51dmhNMUd1bXc4X0E?oc=5",
+      "published": "2026-12-11T08:48:13+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "小马智行Q3营收创新高，Robotaxi挑大梁 - 汽车之家",
+      "summary": "小马智行Q3营收创新高，Robotaxi挑大梁 &nbsp;&nbsp; 汽车之家",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uMTlLcEFTMV9sUzJSZGRPdG5FUzRtRkdROFh0d2ZRSHZjdWUyUm5qMllEVzhMR2YtcW1JeXFka3pmeTRjSjdSbU9tWXFmTVpRN0JoakVweHZzVzRqaXc?oc=5",
+      "published": "2026-12-11T02:30:51+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态"
+      ]
+    },
+    {
+      "title": "新浪网· - 新浪网",
+      "summary": "新浪网· &nbsp;&nbsp; 新浪网",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kQjE3UmNDWmlORjZWbmJlQXdQT0cyQkxaTkh2RlVBRnVfOVVXVnAtcVpPbHVybXFxYkFDV3pBS0RLNGtEVEJjSUVNYUsyNC1rNWxSVWFiSDBUeWlBQ0diZjlYZw?oc=5",
+      "published": "2026-12-10T22:53:00+08:00",
+      "categories": [
+        "行业动态"
+      ]
+    },
+    {
+      "title": "滴滴自动驾驶启用新品牌“沃芽”， 加速全球化布局 - 盖世汽车",
+      "summary": "滴滴自动驾驶启用新品牌“沃芽”， 加速全球化布局 &nbsp;&nbsp; 盖世汽车",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KOTRxS2hHaV80V2NCb1QzeENXckcyUWs3WElWUzFFbUNYS25rNEMzM1UtNTQ1Ml96QldySjc0NURNWUFaSFVwdmFjaV9HdVUy?oc=5",
+      "published": "2026-12-10T18:52:30+08:00",
+      "categories": [
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "奇瑞发布无人出租车战略 计划2030年海外部署10万辆 - 汽车之家",
+      "summary": "奇瑞发布无人出租车战略 计划2030年海外部署10万辆 &nbsp;&nbsp; 汽车之家",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ESmpmcGl6ZFdHS0wwS2kyT1F3c1oydnBmS3Q0VXJpN2tlRnhCU2RCaEF1VUpaM0RUc25VMW44RVRiZ3ktR0hNeTVRMHVjREFLX29sb3FVSEhNcE44ZWc?oc=5",
+      "published": "2026-12-10T18:50:24+08:00",
+      "categories": [
+        "城市运营"
+      ]
+    },
+    {
+      "title": "滴滴自动驾驶启用新品牌“沃芽”，加速全球化布局 - 汽车之家",
+      "summary": "滴滴自动驾驶启用新品牌“沃芽”，加速全球化布局 &nbsp;&nbsp; 汽车之家",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oY3c0djF2MVdyWEN0d2NMTWdyMExCNmNGcmpheHhuS1pPdUszNzZVZDNkOU9ydUMxY051Z1dDcTlDR3FzRFl4dXZyek5hYVprYk1JOXBaQzV3SzFka2c?oc=5",
+      "published": "2026-12-10T18:16:33+08:00",
+      "categories": [
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "中企出海东南亚：百度计划最快今年在新加坡和马来西亚推出「萝卜快跑」业务! - 华人头条",
+      "summary": "中企出海东南亚：百度计划最快今年在新加坡和马来西亚推出「萝卜快跑」业务! &nbsp;&nbsp; 华人头条",
+      "source": "百度 Apollo Go",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMFdpZ0x1bjNjYURtU01ycXBsSF9rLWd0bXB4UVB5WlRzb1FSY2szM3VYTVhUWGl5bXN2U3dWTmJ1bEpkOUt0dmZkdUpnQ3hYQVZJcGRUaTJFLUdXc2VHOVRoaXVrVkJaNEV5eHV5em1EQU5MZkFCLTk0X2pRelhoU2pWSGhwS0ZPMkE?oc=5",
+      "published": "2026-12-10T17:53:52+08:00",
+      "categories": [
+        "企业动态"
       ]
     },
     {
@@ -24,17 +157,6 @@
       "published": "2026-12-10T17:48:07+08:00",
       "categories": [
         "企业动态"
-      ]
-    },
-    {
-      "title": "滴滴自动驾驶启用新品牌“沃芽”，加速全球化布局 - 汽车之家",
-      "summary": "滴滴自动驾驶启用新品牌“沃芽”，加速全球化布局 &nbsp;&nbsp; 汽车之家",
-      "source": "滴滴 自动驾驶",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tV041cDlCZFBZSVdlN3BqdnVvc3RjNDlZdU9CejhuX195Z2Z6ZmI3QV9jbXZXZXFWVnZSSlJnS0RNMTR2UW8ta2ZjdU0xcEJHS25OSXBVaXJJbU0?oc=5",
-      "published": "2026-12-10T17:08:10+08:00",
-      "categories": [
-        "企业动态",
-        "技术车辆"
       ]
     },
     {
@@ -52,8 +174,29 @@
       "title": "滴滴自动驾驶启用沃芽新品牌 - 汽车之家",
       "summary": "滴滴自动驾驶启用沃芽新品牌 &nbsp;&nbsp; 汽车之家",
       "source": "滴滴 自动驾驶",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENmZTSEFNYzl2cHRpbXo2TDJoSk1XOVlJRG16RGhMWm1idk1KYUE1NndfUjU0b3NGU0hjZzVNek9JbGJ5MUxSMnNoeWpGMzU1MkxmWjB0czcxOUU?oc=5",
-      "published": "2026-12-10T16:01:27+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OeVVVNHNrdWo2eFJfRVRYaW9iU3NzOVZOU0EwRXIzM3lyMmNyQWdvTkZhbElKSkNhVzRjeWg2dXdMb2psVFN3aF90dE5fSFo4Wnk4NTBLN3hpbWc0Wnc?oc=5",
+      "published": "2026-12-10T16:28:29+08:00",
+      "categories": [
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "从实验室驶向街头！小鹏甩出Robotaxi王炸 - 汽车之家",
+      "summary": "从实验室驶向街头！小鹏甩出Robotaxi王炸 &nbsp;&nbsp; 汽车之家",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJclFXZmhMbGkzXzJhbURuMHdoZFJpMHRlMC0yZTJET1Rjbl9zejh4N3hPeG5Fa0NSS0VkS1FaTUctYjZfX1JTbFhiY2NfQXpLNERZOFRyS2ZpZjhaNUE?oc=5",
+      "published": "2026-12-10T16:20:50+08:00",
+      "categories": [
+        "城市运营"
+      ]
+    },
+    {
+      "title": "滴滴自动驾驶启用新品牌沃芽 R2搭载L4方案 - 汽车之家",
+      "summary": "滴滴自动驾驶启用新品牌沃芽 R2搭载L4方案 &nbsp;&nbsp; 汽车之家",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fdFdMZlBwa1NBek9YMlZlWjVFZ3d5Z3RGWTBiTmd0Q01HVnpXLU4zN0ZaUnZMc2ROOXNZYlM2UGktdFphc0tuU2FPOEZYTTl1aVZ0cy1JOXg3ZWs?oc=5",
+      "published": "2026-12-10T15:43:23+08:00",
       "categories": [
         "企业动态",
         "技术车辆"
@@ -63,19 +206,30 @@
       "title": "全栈自研L4级！滴滴沃芽前装量产无人车R2开启载客测试 - 汽车之家",
       "summary": "全栈自研L4级！滴滴沃芽前装量产无人车R2开启载客测试 &nbsp;&nbsp; 汽车之家",
       "source": "滴滴 自动驾驶",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NWlJTZXhldTlraWZPWnFkWHUtbDVTNXYzNHAxTDJxcnRfWDVva3h3N0RTMGlBQXFsQl9ndWw3a0JldTdCUG9OaW9OZEktaGd5cklnbGlkaktVbW9qcDl0S19SenhKUGpXMUdB?oc=5",
-      "published": "2026-12-10T15:27:30+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRURObUhMVUN3UUNrcUJtY3pkeDB2d3d3ZHlDeGkxLUllOXI2VGFHTjZzZ1owUmtwNy1xc1hieldvX1poN2ViRmhWZk5uQVBzZGoxNGFHQ0diUUE?oc=5",
+      "published": "2026-12-10T15:26:27+08:00",
       "categories": [
         "企业动态",
         "技术车辆"
       ]
     },
     {
-      "title": "滴滴自动驾驶启用新品牌“沃芽”，品牌标识将陆续更新 - 新浪财经",
-      "summary": "滴滴自动驾驶启用新品牌“沃芽”，品牌标识将陆续更新 &nbsp;&nbsp; 新浪财经",
+      "title": "滴滴自动驾驶启用新品牌“沃芽”，品牌标识将陆续更新 - Sohu",
+      "summary": "滴滴自动驾驶启用新品牌“沃芽”，品牌标识将陆续更新 &nbsp;&nbsp; Sohu",
       "source": "滴滴 自动驾驶",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10U251YllwRTJleU9EMlRxR1VjSUlKYUxRXzE5dUhqRmVCYmY4Z3h0Q05RamNQWHQ2S1lkdDFWVmE5QUNfTC1fZUt3SHFDVHRQNjNXbVhXZ0NxRUFRTzFyVDFaRm91ajA0UTg4OHJyR0lhV0ZWNi11eFFhV2JFM2M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdS1LQ05vT1d1X0pWa1JQNEtRVmVOR0I3X0hMQ0ZNNkdhSDhnSFE3Z3VFYkZUb0RCVVBDdlY2MERfQmVLelpSVXQ2ODNTV3VyQTF1OVJUTW03TU9Ec0QzaWFXczhpa0RyWXFZbXRYQVFRUGY2X2x5cndwdm1jRDE2cVhNREZuc0tn?oc=5",
       "published": "2026-12-10T15:22:41+08:00",
+      "categories": [
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "滴滴自动驾驶启用新品牌“沃芽”，加速全球化布局_车市动态 - 中金在线",
+      "summary": "滴滴自动驾驶启用新品牌“沃芽”，加速全球化布局_车市动态 &nbsp;&nbsp; 中金在线",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wU1Rudk5ENmZKWk5KU0xvcEltampnZ2huNElQR2U3eTVZcWcyQWJVR3BDcTdIUjhrYlF6TzZuV2JLcmZ0QWFNUnRNXzV4N0Z1ZlYwNjc2Mlhzdy1scC1NREk5UzR2bjhsZ0g0ag?oc=5",
+      "published": "2026-12-10T15:00:05+08:00",
       "categories": [
         "企业动态",
         "技术车辆"
@@ -113,6 +267,17 @@
       ]
     },
     {
+      "title": "文远知行发布新一代世界模型，Robotaxi新城市上线最快仅需3个月 - 盖世汽车社区",
+      "summary": "文远知行发布新一代世界模型，Robotaxi新城市上线最快仅需3个月 &nbsp;&nbsp; 盖世汽车社区",
+      "source": "文远知行",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QdU45bVVBc0l0Xy1xcmctMVgwaXE5TjRnb0RJUGRwWExSTjZiQUF6SU0wRGpoQjVBbHRTSUtUOXllTWFPQ3R4RGFXTjJDai1K?oc=5",
+      "published": "2026-12-10T07:37:02+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态"
+      ]
+    },
+    {
       "title": "欧洲的Robotaxi，被困在慢车道 - 汽车之家",
       "summary": "欧洲的Robotaxi，被困在慢车道 &nbsp;&nbsp; 汽车之家",
       "source": "中国 自动驾驶出租车",
@@ -120,6 +285,16 @@
       "published": "2026-12-10T06:07:18+08:00",
       "categories": [
         "城市运营"
+      ]
+    },
+    {
+      "title": "Bilger希望推动德国自动驾驶加速发展 - VISION mobility",
+      "summary": "Bilger希望推动德国自动驾驶加速发展 &nbsp;&nbsp; VISION mobility",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMG1Scy1zR1I0b18zSDQyR3lLWnRyN3VtWXZlV2I1VHNrOVZGbXRsZmJya1pSMmFCcWM0Q1lqQjBGeFp2SkE5M3lxNFBzanFCM0haR0pqUXo3b1FRZ3h0bkxOR1BYeVhBckVObnZ0clR2Rk1KRElOX1l3dVNYVWd2cmNySHlpM015aF9KeWRBSm5lX0U2NDdScE5B?oc=5",
+      "published": "2026-12-10T00:13:00+08:00",
+      "categories": [
+        "技术车辆"
       ]
     },
     {
@@ -142,101 +317,6 @@
       "categories": [
         "城市运营",
         "技术车辆"
-      ]
-    },
-    {
-      "title": "文远知行发布GENESIS 2.0：四大能力推演自动驾驶未来 - 人工智能",
-      "summary": "文远知行发布GENESIS 2.0：四大能力推演自动驾驶未来 &nbsp;&nbsp; 人工智能",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hZ1pwRTNMbEJYalg0cWhWemlUUlFla1djVmtwQ2J6Z1UwZlEzZEdXcXk3UkM2MlVaS3JLX0V5REkwNmk5UzhQUnl1MVFNajdveHc?oc=5",
-      "published": "2026-12-09T21:43:00+08:00",
-      "categories": [
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "文远知行WeRide GENESIS 2.0升级 - 汽车之家",
-      "summary": "文远知行WeRide GENESIS 2.0升级 &nbsp;&nbsp; 汽车之家",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUWt5QnFKRjZDNXM0NlMyZktpR2pObHNIckhPZXJtSThmcHZLNWduRnd3LU41ZHJHa0p1cklkeUc0Z1R6UDJxeXlROFcxTFhobGstMnFLQWxnWFE?oc=5",
-      "published": "2026-12-09T19:45:57+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "文远知行正式发布新一代世界模型WeRide GENESIS 2.0 - 易车",
-      "summary": "文远知行正式发布新一代世界模型WeRide GENESIS 2.0 &nbsp;&nbsp; 易车",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wNlU0Y2hpZ3Q2TzZldFJDOHpfaFplVGd0VXJRSVRsWm01QUVkTHpjOEZNZmhBN0ZaUVAySnliTWlucUw0WG4xNk9ZcFZyUmdhR0hWREpFNXlvMmVaZ0xQR2lZS0pHNERWQ0tBR21na1Y?oc=5",
-      "published": "2026-12-09T19:11:26+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "适配周期砍半：文远知行的自动驾驶世界模型，藏着什么生意账？ - BT财经",
-      "summary": "适配周期砍半：文远知行的自动驾驶世界模型，藏着什么生意账？ &nbsp;&nbsp; BT财经",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mcUFqYmoybVVLc1B3SWpVYThTN3dIVWt6SlhtRlJHV0pOWmZSWkhaTVVMNWU1R0hQVmdIMGZSeVB6Q0hiWHk5R1FTa0xTTklkVXA1SUw1WjB4THJB?oc=5",
-      "published": "2026-12-09T17:56:22+08:00",
-      "categories": [
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "文远知行发布新一代自动驾驶世界模型WeRide GENESIS 2.0 - 汽车之家",
-      "summary": "文远知行发布新一代自动驾驶世界模型WeRide GENESIS 2.0 &nbsp;&nbsp; 汽车之家",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uWndzcjVKZG9yTjFYbDlJc2U1WVJQUXJyLXotTTVUMXRpOWJ3MzdudUpQaERBTjJ2elpXZUJkamEtYVlDcFBwbVBJaGxKTENXRXJMZGFFUGRLMjJKdGs1NXU0U3d4VmJSSjZV?oc=5",
-      "published": "2026-12-09T17:30:49+08:00",
-      "categories": [
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "文远知行正式发布新一代世界模型WeRide GENESIS 2.0 - Sohu",
-      "summary": "文远知行正式发布新一代世界模型WeRide GENESIS 2.0 &nbsp;&nbsp; Sohu",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3lfVzc1bTNiVlFyTUtGQ1Q0Q2xwY1dtVmtyRHhvOG1rV2o1dUJBTUpzZWNmV2c0VmtaRmVjOTNvcjFCck5RbTdydE1aSDdXeW92TE11MlN5N1hIaVBWZHo3b3QyUHZKVzQxOXpRd2RRZmtVY05HcFJxT080dUhyMXAxUHZSMUpYZ2dVeA?oc=5",
-      "published": "2026-12-09T16:55:19+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "文远知行正式发布新一代世界模型WeRide GENESIS 2.0 - 证券日报",
-      "summary": "文远知行正式发布新一代世界模型WeRide GENESIS 2.0 &nbsp;&nbsp; 证券日报",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FdzdlNDkybnRnQ193WkRQUTJjbjZ6MTZSNXJ6VEthNEtQYmYzTHhGd2ExekRSUzJwNjlJSmFBSHpsVmE5ZURfVVB1V1FCTkR4MHJ5Ynp6Wi1Sb0VKRUd6N213MzFoUHh0dk5LTTRHZw?oc=5",
-      "published": "2026-12-09T16:55:00+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "文远知行发布新一代世界模型WeRide GENESIS 2.0，自动驾驶研发效率大幅提升 - 凤凰网科技",
-      "summary": "文远知行发布新一代世界模型WeRide GENESIS 2.0，自动驾驶研发效率大幅提升 &nbsp;&nbsp; 凤凰网科技",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPckJUVE5ybk1pUTQ0VTRLMy1NZnlOM01MTGhGaml1UlRreUVDWVFaY05HZWtuNEJudm9IT3JVWUg4QWhUZjFzTXQ1MS0?oc=5",
-      "published": "2026-12-09T16:28:04+08:00",
-      "categories": [
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "全文|特斯拉Q2业绩会实录：Robotaxi安全性极高 - 新浪财经_金融信息服务商",
-      "summary": "全文|特斯拉Q2业绩会实录：Robotaxi安全性极高 &nbsp;&nbsp; 新浪财经_金融信息服务商",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxQTEk5SjlPN2hYQlAzMVg5T3VWSlgyR0ZIc0FTUnJXQ0lpYVRveVF3eHBKSnpYb2U5VHpIUWNLeTN5a0hPTjFnbmlCMVZuVHE3M0xXQWtGeTdxVnZvZjRIZy1IZG1qbFY0X3pveW9DUFVUMXIxck9uWDYwZUlqTUZaUk1HbFIzbEwzQzN4T2FweG15dkV4aDdsWUl0eUZiVFI2N0N2VENzYlFqSTkxdEVmUUtJUXdjMno3VVNGNTRVekI2QTVhUkcwS3dGc3dPTWZZSWIybjloQl9zcTVqeE9TM1dmbXEteHpGQmhZNFV5V0YySDd1MVIzVUtKMFJXUlZUdkh4TmthNU5TenFPOGpJZGhuT2txcVd4MXBGMGxuTll1eXRNdzB4MFZxbjNBbzJLSGEyZlpIQU9falpUcjBtU1V6MHAzcGJ0dnVzSWZxNm4zUTNSMXI5NUxOTlF2Tkg4cjF4Yldmd0lWV0U4Ulp0YmVQbU1rVWZkLXJNeXZMa1d4b04xXzlBUjJvdkkzTFFvQnZuQmljZFBoTkJaNTBFWC1YQTNQbm9fUGwxMDh5eDlGMTFfUVhvTE0tdHNQRkw4UGx4M2tKRXJMOEp1eWtKY09UYmhEX1BuLTRrZ2lwMFpDbFZ6Q0NoblhFM3lNU0I5R051a3ZSeWhZcEJqOThzbjh1c1F0bkNoZ3FDS1JYdlh1OWQwY2ZLRUNUUGY?oc=5",
-      "published": "2026-12-09T06:14:28+08:00",
-      "categories": [
-        "城市运营",
-        "安全事件"
       ]
     }
   ]
