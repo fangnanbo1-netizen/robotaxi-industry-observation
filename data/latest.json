@@ -1,111 +1,32 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13T21:17:24.337619+08:00",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T21:56:06.927679+08:00",
   "timezone": "Asia/Shanghai",
-  "total_items": 10,
+  "total_items": 2,
   "china_priority": true,
   "items": [
     {
-      "title": "美国Waymo拥有压倒性的行驶数据，中国小马智行则具备更强的价格竞争力 - 매일경제",
-      "summary": "美国Waymo拥有压倒性的行驶数据，中国小马智行则具备更强的价格竞争力 &nbsp;&nbsp; 매일경제",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YVnlaOVBHdG5TUmZZemNlUzV3TmthcjItbE9FU3lnOGZlb1RPWUpnT0RDdjhOb3F3aGZlQnBOZmx2ZmNxS0NNRHBQWERDTUJhdkpr?oc=5",
-      "published": "2026-12-13T16:29:52+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "官宣落地曼彻斯特，小马智行欧洲扩张进入新节奏 - 汽车之家",
-      "summary": "官宣落地曼彻斯特，小马智行欧洲扩张进入新节奏 &nbsp;&nbsp; 汽车之家",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHOFRBbnNScDRfSGl1VVNVcHB3X1pSdFM0aXF0bl9rVFF4aHU4dUtrUWwwWWdPSTluekxYYzBLcDNyOXFhbk9XZlN5S0ZDTUNob2VWTzlnSDdhcHM?oc=5",
-      "published": "2026-12-13T01:03:29+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "小马智行：以全链路安全建立用户信任，Robotaxi 将与传统出行形成互补 - 上海新闻",
-      "summary": "小马智行：以全链路安全建立用户信任，Robotaxi 将与传统出行形成互补 &nbsp;&nbsp; 上海新闻",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxbXpHczJjZW9qM1hGaWtEZ1E5OGZ2VXBOMEduaGljSTZuUHZ3OXR3Vld3akV2enFBUVBieFhhR0JYSEwxOE5LWGNVb2kwODZ6cWxfOUprV09jX0tZcFVuaDk0Q0w1RFlsME5rRm9vQnBNUQ?oc=5",
-      "published": "2026-12-12T18:57:00+08:00",
+      "title": "港股异动| 文远知行-W(00800)早盘涨超8% 自研世界模型升级至2.0 L4级Robotaxi新城市适配周期缩短 - Moomoo",
+      "summary": "港股异动| 文远知行-W(00800)早盘涨超8% 自研世界模型升级至2.0 L4级Robotaxi新城市适配周期缩短 &nbsp;&nbsp; Moomoo",
+      "source": "文远知行",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNb0UtY3RDVnUtNDBnbUp0eWpQOVhkdTI0Vm54YUREdklkTk50ZU16ZFlBVDRnaDNPYjlwZk4yMVZ5SURxdGJKMFJXc3Q5U3BTSmRBY0xUVkRCTVNw?oc=5",
+      "published": "2026-12-14T13:04:50+08:00",
       "categories": [
         "城市运营",
         "企业动态",
-        "安全事件"
-      ]
-    },
-    {
-      "title": "买一辆Robotaxi送自己上下班，空闲时间自己去跑出租，可行吗？ - 汽车之家",
-      "summary": "买一辆Robotaxi送自己上下班，空闲时间自己去跑出租，可行吗？ &nbsp;&nbsp; 汽车之家",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95aXNVS3lyQlJFRHJ4dVFVekdKUFJKUjV6UF9xQXZ3dDZmbVFNZ3RDNFVXUVduY3dCSzBQUjF4a3FtdGJCdEM0andlZVY1NHdBNUhLYkVCaml0TW8?oc=5",
-      "published": "2026-12-12T17:12:52+08:00",
-      "categories": [
-        "城市运营"
-      ]
-    },
-    {
-      "title": "奇瑞发布无人出租车战略 计划2030年海外部署10万辆 - 汽车之家",
-      "summary": "奇瑞发布无人出租车战略 计划2030年海外部署10万辆 &nbsp;&nbsp; 汽车之家",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ESmpmcGl6ZFdHS0wwS2kyT1F3c1oydnBmS3Q0VXJpN2tlRnhCU2RCaEF1VUpaM0RUc25VMW44RVRiZ3ktR0hNeTVRMHVjREFLX29sb3FVSEhNcE44ZWc?oc=5",
-      "published": "2026-12-12T16:22:25+08:00",
-      "categories": [
-        "城市运营"
-      ]
-    },
-    {
-      "title": "自动驾驶新能源汽车将规模应用（解码“十五五”专项规划） - 人民日报",
-      "summary": "自动驾驶新能源汽车将规模应用（解码“十五五”专项规划） &nbsp;&nbsp; 人民日报",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mVTR4N2FZX0w1UWQtM1FIbjlDSFRwQlhwTERNdEpPZ2dXeVA1R0hYdXIwdExCbUNRNEpDZGp6OTdOU0k2RDRnQ1lobFJ0MlFQNXRMNy1sNkFxd0dwZVRyTEVCb1pORHNqVTFSYzc2Q004MDFHeU9zSVlCWHlaU2M?oc=5",
-      "published": "2026-12-12T08:10:12+08:00",
-      "categories": [
         "技术车辆"
       ]
     },
     {
-      "title": "富国银行首次覆盖特斯拉：人形机器人业务的增长潜力已反映在股价中 - Sohu",
-      "summary": "富国银行首次覆盖特斯拉：人形机器人业务的增长潜力已反映在股价中 &nbsp;&nbsp; Sohu",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQajdoTE9RX3YwLVNkOGhFc1VJQ3dYaFNnRkFIdEJidkxXX2hlMGtUVTlzaDB1YkdjWG1NUXUtOURmcHB2SHFBdkM1SV9qcnE4M1JRT0ltR1o2WTl4cUxxYm5iR1NXaDlRVURUM1BNMS1VbE9XS0tKd3AtNXVyQUc2YlNRdS1EUERrT2FWbw?oc=5",
-      "published": "2026-12-12T00:14:10+08:00",
+      "title": "港股异动 | 文远知行-W(00800)早盘涨超8% 自研世界模型升级至2.0 L4级Robotaxi新城市适配周期缩短-证券之星 - 证券之星",
+      "summary": "港股异动 | 文远知行-W(00800)早盘涨超8% 自研世界模型升级至2.0 L4级Robotaxi新城市适配周期缩短-证券之星 &nbsp;&nbsp; 证券之星",
+      "source": "文远知行",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rWUF2RTBjNUxleHhyNGlLZFdLU2lLd1FReHl2RzJNN0k2dzRBcm4wVTlZUk9GRER0ZXRINnoyc2hNOGtqWldick5faWZaYV8zRWtnNTAyTFlVLW9yeWc?oc=5",
+      "published": "2026-12-14T11:33:13+08:00",
       "categories": [
-        "行业动态"
-      ]
-    },
-    {
-      "title": "滴滴自动驾驶启用沃芽新品牌 - 汽车之家",
-      "summary": "滴滴自动驾驶启用沃芽新品牌 &nbsp;&nbsp; 汽车之家",
-      "source": "滴滴 自动驾驶",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OeVVVNHNrdWo2eFJfRVRYaW9iU3NzOVZOU0EwRXIzM3lyMmNyQWdvTkZhbElKSkNhVzRjeWg2dXdMb2psVFN3aF90dE5fSFo4Wnk4NTBLN3hpbWc0Wnc?oc=5",
-      "published": "2026-12-11T21:21:51+08:00",
-      "categories": [
+        "城市运营",
         "企业动态",
         "技术车辆"
-      ]
-    },
-    {
-      "title": "Nobody Can Agree On What A Robotaxi Should Look Like - InsideEVs",
-      "summary": "Nobody Can Agree On What A Robotaxi Should Look Like &nbsp;&nbsp; InsideEVs",
-      "source": "海外 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWNzI0bDJYOHo0d2w2OW5TZXFXTDJTcHZnQm9UazN0QUZDTlk1aEVfN21sN2lDWU55ajdlelZPSk1oc2JULWtWUk1JQ0FFcDR4bVBTN1Q1al9mWEFndmFjTG5uRnFMUDFCdkJzNzhHVlE4b3ZZWFE?oc=5",
-      "published": "2026-12-13T10:39:23+08:00",
-      "categories": [
-        "城市运营"
-      ]
-    },
-    {
-      "title": "Zoox, Tesla, Waymo: A guide to Miami’s self-driving taxis - Miami New Times",
-      "summary": "Zoox, Tesla, Waymo: A guide to Miami’s self-driving taxis &nbsp;&nbsp; Miami New Times",
-      "source": "海外 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDNXUjlVaE1BRXp0RWc4VVVxNk1EY1RPeFJQSzlTYXJWSG5ZOXh2ZnFWWl9WYzRMNW1BM0pwRTlFakpaMl9aZmYzcElhWlhCS0ZaTmJvOFJ1TXRzdjZSZHNBbjZjSXpHYU5VSWFxU3N6MWN0SDhNWUgtT1NGemFDUTVUOVlXZjNkYTAwMGdDbW9EdHBoeklfaVNXTDM4emc?oc=5",
-      "published": "2026-12-12T00:37:02+08:00",
-      "categories": [
-        "企业动态"
       ]
     }
   ]
