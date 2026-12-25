@@ -1,10 +1,99 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24T13:56:56.970177+08:00",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T13:51:28.120892+08:00",
   "timezone": "Asia/Shanghai",
-  "total_items": 40,
+  "total_items": 39,
   "china_priority": true,
   "items": [
+    {
+      "title": "优步创始人大赞特斯拉Cybercab：“已成为我在奥斯汀的日常交通工具” - 搜狐网",
+      "summary": "优步创始人大赞特斯拉Cybercab：“已成为我在奥斯汀的日常交通工具” &nbsp;&nbsp; 搜狐网",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXJTck5oVHl4LUI4VTZMSi1lLXFXZkZCY1gwZXJ2TXRicXRYdWd4RmhLbXRmSVRYakd2bzFHUGxqMlVuSm1ZTmllMXBZb28zS3owNW9rbF9HN001TTBxX19ZcFZ5LTNQdW1Bcnl6UHoyUWlnczlXdEdpeDhYTWpsMXROcDFockxFbFJOeg?oc=5",
+      "published": "2026-12-25T07:31:21+08:00",
+      "categories": [
+        "行业动态"
+      ]
+    },
+    {
+      "title": "无人驾驶出租车“期末考”：单车拼智能， 车队拼容错 - 盖世汽车",
+      "summary": "无人驾驶出租车“期末考”：单车拼智能， 车队拼容错 &nbsp;&nbsp; 盖世汽车",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04VW5LQmFMdXJ0alhobkN5MnI5bHBONGNSZm05a3JXVXp3cUllTndIbmloeGRKOU8yVnBkVVBuVkxOXzVsN1dmLWpqOFlONGdu?oc=5",
+      "published": "2026-12-25T00:06:34+08:00",
+      "categories": [
+        "城市运营",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "小马智行联合Uber、Verne计划2027年在柏林推出Robotaxi 服务 - 盖世汽车",
+      "summary": "小马智行联合Uber、Verne计划2027年在柏林推出Robotaxi 服务 &nbsp;&nbsp; 盖世汽车",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RQ01aR2hpLWZvN09xU0pEUWMwelNiZ2dVc0VuVkRzRldSbGlTbnkxT1JrZlNaSnZfTjB4VmNhdmJCWGNXYUdwRlpoWS14d1g1?oc=5",
+      "published": "2026-12-24T18:41:15+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态"
+      ]
+    },
+    {
+      "title": "元戎启行Robotaxi业务出海再进一步，与VinFast达成量产开发合作 - 新浪网",
+      "summary": "元戎启行Robotaxi业务出海再进一步，与VinFast达成量产开发合作 &nbsp;&nbsp; 新浪网",
+      "source": "中国 Robotaxi",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53SXU0MWlTNEphbTJDZG5WZlp6MHNROGVtTFgxYzdSR29XS2xCUmhMc1M3bEZ0eVE1Y1JnbDNHalRqR3BuNzJvQm51M1Ffa0lfTFFWcTg4ZkdMVDBpS3lpNDJQNmpadnR5NEtmbjdoNUw?oc=5",
+      "published": "2026-12-24T17:12:00+08:00",
+      "categories": [
+        "城市运营",
+        "资本合作"
+      ]
+    },
+    {
+      "title": "小马智行(02026.HK)与Uber及Verne计划明年在柏林推出Robotaxi服务 - AASTOCKS.com",
+      "summary": "小马智行(02026.HK)与Uber及Verne计划明年在柏林推出Robotaxi服务 &nbsp;&nbsp; AASTOCKS.com",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0tzM1VpMWhYZUxUeUY4Y19wSWxodm9TSmFqWDhKQjJMZnFGREdkQnpxb3BSYzNTZFVRVzVIeWRLT3ljWHpMNHY3RWpGRzNiZFVKUVZZSnZSa0tOX0Rud1o5dXRxNU9nSjNNSHlCdXY3WkliVkVEUHVXeUNFWFBaNFMxV2V3OXY1UjNF?oc=5",
+      "published": "2026-12-24T16:13:00+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态"
+      ]
+    },
+    {
+      "title": "获德国全境L4测试许可 小马智行三方2027年柏林推Robotaxi - 汽车之家",
+      "summary": "获德国全境L4测试许可 小马智行三方2027年柏林推Robotaxi &nbsp;&nbsp; 汽车之家",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ScFJUOURHQUlRRHZkUjNiT0ZLMllIaGYtV0JCbkxTbTNlWkdFcW03T2ZaOURSbUVfWHVoUWdYN1ZKTks5MV9DdVRGMFVuUWFnejR0TW8tSVVGeTQ?oc=5",
+      "published": "2026-12-24T15:10:17+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "小马智行与Uber、欧洲出行公司Verne共同宣布将在德国柏林部署Robotaxi - 凤凰网汽车",
+      "summary": "小马智行与Uber、欧洲出行公司Verne共同宣布将在德国柏林部署Robotaxi &nbsp;&nbsp; 凤凰网汽车",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QVWhNZ01pRldBYU1Ma2prajk0YUt2YzdtUDVPVDV6TXp5T2xjNFVLWHpOMlNObVEtYVl0QlVKRG9TWS1STHpJdkVPcGg?oc=5",
+      "published": "2026-12-24T14:21:46+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态"
+      ]
+    },
+    {
+      "title": "小马智行获德国全境L4测试许可 2027年柏林落地Robotaxi - 汽车之家",
+      "summary": "小马智行获德国全境L4测试许可 2027年柏林落地Robotaxi &nbsp;&nbsp; 汽车之家",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kaWNkU2VHdnJuWm5oa1NxbVJoVWNpOVo3SmlMdXBZLVEyUkVRUHNGc1J5WXFiLUFWR3owbk8xRFhZZGhKZ0VWdWxyc0lfQjlFUGJrMU5va1Y2MmM?oc=5",
+      "published": "2026-12-24T14:10:44+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态",
+        "技术车辆"
+      ]
+    },
     {
       "title": "小马智行获德国全境L4测试许可 - 汽车之家",
       "summary": "小马智行获德国全境L4测试许可 &nbsp;&nbsp; 汽车之家",
@@ -38,17 +127,6 @@
       ]
     },
     {
-      "title": "小马智行与Uber计划在柏林推出Robotaxi - www.itsdw.cn",
-      "summary": "小马智行与Uber计划在柏林推出Robotaxi &nbsp;&nbsp; www.itsdw.cn",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCZDQxVW9BSl9jd0tmNTRTbjFET0I2SjM2RnkyRzBwSWpydnFXM0RURTFlT0x2NUJjQUZRdkx5d1RfU3lqWE1IeTQ1dWI?oc=5",
-      "published": "2026-12-24T12:21:21+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
       "title": "小马智行获德国全境L4测试许可，2027年初在柏林推Robotaxi - DoNews",
       "summary": "小马智行获德国全境L4测试许可，2027年初在柏林推Robotaxi &nbsp;&nbsp; DoNews",
       "source": "小马智行",
@@ -64,11 +142,21 @@
       "title": "小马智行获德国全境L4级自动驾驶测试许可，计划2027年在柏林推出Robotaxi服务 - 网通社汽车",
       "summary": "小马智行获德国全境L4级自动驾驶测试许可，计划2027年在柏林推出Robotaxi服务 &nbsp;&nbsp; 网通社汽车",
       "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fOVNMY1pCdHNYN0dfdTVKbUNzQ3MxRXFFMjNBNk1NQ2c4UDliRk41YVFkVkR1R2xMVEFvTmlUYnhvcVdyRnA5YnJCYUg5M2VsVndtcVBWV2hFTHM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kakNvRzdPYmJlbDh5SldZYVlhS0ZQdDJDME8tZmoxUTU5bDJRYzZTb0tKYV8zd25zelBCWlFmVEg1azJEME9HRDVQenpzS1NfbnA5NG1rTllhcTRM?oc=5",
       "published": "2026-12-24T12:00:10+08:00",
       "categories": [
         "城市运营",
         "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "奥迪与CARIAD获德国L4高速测试许可，最高时速130公里 - 汽车之家",
+      "summary": "奥迪与CARIAD获德国L4高速测试许可，最高时速130公里 &nbsp;&nbsp; 汽车之家",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xT3Byc0lmTHdNM0Q2SnotQVNaU1VPbDdPSFJsRVotcTRoZ2hlLTNGdFRuTGxVQm94TG54VUpCUFB5bUJ3N3F4VEp5VkI0eEJVN24xUTliNGNmczQ?oc=5",
+      "published": "2026-12-24T11:40:36+08:00",
+      "categories": [
         "技术车辆"
       ]
     },
@@ -80,6 +168,28 @@
       "published": "2026-12-24T11:00:22+08:00",
       "categories": [
         "技术车辆"
+      ]
+    },
+    {
+      "title": "小马智行早盘涨逾4% 小马智行携手Verne、Uber在德国柏林部署Robotaxi - 搜狐网",
+      "summary": "小马智行早盘涨逾4% 小马智行携手Verne、Uber在德国柏林部署Robotaxi &nbsp;&nbsp; 搜狐网",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd2dNY1ZsbDZoYnNLTWdsQ24tb0Z0TEp4TUtaRUVyXzZ6SGVtd2VqenhpNTBWNWh5dWN6OC1xNW90dGJYa2kxWF92dlA3bU81VjV3Wk5kT1JkTnhKM2dmR0tTajB0c01ZQ05jZGswdWNkcVJHUFFfSU1nOXJvYkVDaE56Q0w4bEo2?oc=5",
+      "published": "2026-12-24T10:18:53+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态"
+      ]
+    },
+    {
+      "title": "港股异动 | 小马智行-W(02026)早盘涨超4% 小马智行携手Verne、Uber在德国柏林部署Robotaxi-证券之星 - 证券之星",
+      "summary": "港股异动 | 小马智行-W(02026)早盘涨超4% 小马智行携手Verne、Uber在德国柏林部署Robotaxi-证券之星 &nbsp;&nbsp; 证券之星",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05bFBwXzRSWk54RlRueHM3ZjU1eWpHQjdpdmVKZ05reEgzQml2NGh6ZU5HV3VvOTRJQ1ZUSnJydnZlWV9hZ1NYZzFmV3BLdlh3cklpbGxNNV9PampnMGc?oc=5",
+      "published": "2026-12-24T10:01:24+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态"
       ]
     },
     {
@@ -95,34 +205,14 @@
       ]
     },
     {
-      "title": "出海日报｜华新建材巴西收购案完成当地行政审批，小马智行将在柏林部署Robotaxi - Jiemian.com",
-      "summary": "出海日报｜华新建材巴西收购案完成当地行政审批，小马智行将在柏林部署Robotaxi &nbsp;&nbsp; Jiemian.com",
+      "title": "《股市简讯》中国小马智行升4.9%，计划2027年在柏林推出Robotaxi服务 - TradingView",
+      "summary": "《股市简讯》中国小马智行升4.9%，计划2027年在柏林推出Robotaxi服务 &nbsp;&nbsp; TradingView",
       "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aWnlDcGczU1dsTVlNb0xJQWZMRm84U050MFpHLVFuUG1ZQ3N2QkVjRm5rR3RsS1dndGMydnZyeG15cW9pTnJDamg0X3pEUElQSVZkcVZTejM?oc=5",
-      "published": "2026-12-24T09:38:22+08:00",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RRE1XS254eGlmSks0NW5qTFZTS3g5OXhwNTRRNlZtbXhTMmFqRlRXazJKb2tQMGxkVEtCYVBXVlRrMXBiT214d0hiZkdaSXZaQlIxUTBSNUVJakUxZ3FXSFlUWl9HM01JLTRvY21DVWNJWUs1dFFB?oc=5",
+      "published": "2026-12-24T09:53:42+08:00",
       "categories": [
         "城市运营",
         "企业动态"
-      ]
-    },
-    {
-      "title": "智驾品牌接连落地，“广州样本”复制出海 - 新浪财经",
-      "summary": "智驾品牌接连落地，“广州样本”复制出海 &nbsp;&nbsp; 新浪财经",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3MlNrRnkzTkpoUlRad3YySmlCcmJQT25sT1FIeUxjMVVfSVJpcHNqcmFudXFXd1Nya0IwUFRtUHVfWHVTSVY3Rl84aW1scFlPV251M3lUck16Sjl4azVjTWhkU0tPVFBGUG9scjNWZlpTeXhxRkNBZw?oc=5",
-      "published": "2026-12-24T07:24:00+08:00",
-      "categories": [
-        "行业动态"
-      ]
-    },
-    {
-      "title": "“将送到您家，请自行接收”……特斯拉赛博无人驾驶电动车首次面向个人销售 - 매일경제",
-      "summary": "“将送到您家，请自行接收”……特斯拉赛博无人驾驶电动车首次面向个人销售 &nbsp;&nbsp; 매일경제",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oeFluc01MN09vU29SODFtLXFxV0RGV0VTY0JfOVFCQS01Y2FaYkwzMVU4YndERFl0NzNyUDhHaHN0RGdoaDl3NFdYSQ?oc=5",
-      "published": "2026-12-24T06:03:39+08:00",
-      "categories": [
-        "技术车辆"
       ]
     },
     {
@@ -139,11 +229,33 @@
       ]
     },
     {
+      "title": "勇闯自动驾驶“无人区” - 搜狐网",
+      "summary": "勇闯自动驾驶“无人区” &nbsp;&nbsp; 搜狐网",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWUxHV3JEYkxLMFNnNzJJRXJDRTRlcDVmaEtZSl9ldEd6cjRyMmdiSkxmSzFmRXBJZE9Ob2I5R2x2dUttUDNTQXdySmc5ZDhud0FjY0tVbEJmMkJtQWU2M3BuVFZka3lZTVktWVJZenpTRVJNRHdTRVhUMXRGRzVQQkVBTWYwS2xn?oc=5",
+      "published": "2026-12-24T00:55:49+08:00",
+      "categories": [
+        "技术车辆"
+      ]
+    },
+    {
       "title": "小马智行与Uber、Verne在柏林部署Robotaxi，获批德国全境L4级自动驾驶测试许可 - 新浪财经",
       "summary": "小马智行与Uber、Verne在柏林部署Robotaxi，获批德国全境L4级自动驾驶测试许可 &nbsp;&nbsp; 新浪财经",
       "source": "小马智行",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOVB5VW4zazd0bWtFTXF0RW5lMlZidUwybjFGeHBNYzcta0JOVGw2U0JPbUlzbmRqRm42RmVPQlJCNWFWQjdWUTJvYTBSQUdEZDZGc3k1bE9ta0tqcDJ1d0M1M3BGNW9wVC1xVnc5NGhSY2VPY0xYb29penY2UVZwM25Ga0pvUkJxLTJfazFvRnJkNFNwdTUxX3NweGtFa3VadHdDUjhMeEhlM25KTGh0ZnJHUVF2RnlOc0x5ZEYxd1dfaUwwc1ZUcEgzZllLUUdqcHZVUjNIejRmdFBjQ1JCSjExelZJdWNpRi1OX0ZxTnJzejRNc0hFUDJWcmc0dWRBRDBVN0xvVHBOZw?oc=5",
       "published": "2026-12-24T00:07:13+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "小马智行获德国全境L4测试许可，计划2027年在柏林推出Robotaxi 服务 - 盖世汽车",
+      "summary": "小马智行获德国全境L4测试许可，计划2027年在柏林推出Robotaxi 服务 &nbsp;&nbsp; 盖世汽车",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2OTRtUnVYRE9CcGRTOGZQYzNGNnphWEthaXVxQWZtcVFLeWlueVRrOTN3YlA4eHFuenBOcEgtRlEzTHd5bFNnZHBjS1N1a3Z5?oc=5",
+      "published": "2026-12-23T23:00:00+08:00",
       "categories": [
         "城市运营",
         "企业动态",
@@ -166,6 +278,18 @@
       "summary": "文远知行与Uber合作拓展至英国 Robotaxi GXR将在伦敦测试 &nbsp;&nbsp; 凤凰网汽车",
       "source": "文远知行",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2b1NCOE1mZm1RSXVKcm5KRldmQWd5VWY0TUNWeENUcE1NVG5SbUhhVjhLeVNpTk52MnBIVGM4Mi1TSTMtc0dENTlRWDk?oc=5",
+      "published": "2026-12-23T20:55:30+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态",
+        "资本合作"
+      ]
+    },
+    {
+      "title": "文远知行与Uber合作拓展至英国 Robotaxi GXR将在伦敦测试 - 易车",
+      "summary": "文远知行与Uber合作拓展至英国 Robotaxi GXR将在伦敦测试 &nbsp;&nbsp; 易车",
+      "source": "文远知行",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sR1lmZGsyR1B3MENZOVRJSkIyTFotbmFyVEk0QlgybnNSVEFpd2k2T1MtQkhONy1WQ2VWS2xpcUo3Qzg4SjFTcGQ3OTVuTjZoYmZRWXJtcjlEd0l4bFNWS3BjUnpidXZUaVpNaXlSU0g?oc=5",
       "published": "2026-12-23T20:55:30+08:00",
       "categories": [
         "城市运营",
@@ -209,7 +333,7 @@
       "title": "小马智行获德国全境L4测试许可 2027年柏林推Robotaxi - 汽车之家",
       "summary": "小马智行获德国全境L4测试许可 2027年柏林推Robotaxi &nbsp;&nbsp; 汽车之家",
       "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtdFRQZVFqQTNQeFJqLU51NF9La1dXck1uWGFwOHhoakkzYjgzUlNxS3oxWXVMNzVGc1hVOTJYUXlIcjNPSkVmMkhIdDJJUDlVM3dRejJ1S055cjA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lNjJ6R3dFc3Njdy1BYndtYVJGQXVQUjlHYVpfdXBGSWhxeXVWTzJPUkNudHVrbGl3cGozY1N2NVlZNkJaaDNxdFNGTzdVMG9CSzB6SHpPQ1ROMnpqRkE?oc=5",
       "published": "2026-12-23T17:14:14+08:00",
       "categories": [
         "城市运营",
@@ -240,6 +364,16 @@
       ]
     },
     {
+      "title": "新浪网· - 手机新浪网",
+      "summary": "新浪网· &nbsp;&nbsp; 手机新浪网",
+      "source": "小马智行",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BeWVMa3UxZ0R6Vkg3Yjk3ME02U3EzbC1fMERhdDRrM1JpaUpkeWkxTFA1SDdXb1VISVNCSVlBWWVWOGJIcWlXMGRKVkhfU1RMdWx0d1hNc3Y1NkJleDlROG9Ubw?oc=5",
+      "published": "2026-12-23T16:54:00+08:00",
+      "categories": [
+        "行业动态"
+      ]
+    },
+    {
       "title": "欧洲版图再扩张！文远知行Robotaxi驶入伦敦，测试范围居中国企业之首 - 凤凰网",
       "summary": "欧洲版图再扩张！文远知行Robotaxi驶入伦敦，测试范围居中国企业之首 &nbsp;&nbsp; 凤凰网",
       "source": "文远知行",
@@ -248,16 +382,6 @@
       "categories": [
         "城市运营",
         "企业动态"
-      ]
-    },
-    {
-      "title": "右舵版下线、新增落地城市，中国自动驾驶企业海外版图加速扩容 - 北京日报",
-      "summary": "右舵版下线、新增落地城市，中国自动驾驶企业海外版图加速扩容 &nbsp;&nbsp; 北京日报",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZFRjTjl5V1hEcGZSTENxOXdxdkdHeVIxSnh6ck80VW84M3VPLW1RdVM3clhKcU8wYkF1X3JpZWtQclctQXB0ZEtvdzM0b1puUHUxejRnc3Z6QW04MzZCM1NtVUZqNzFvRDFEUVZ1SEFjdHBEUnk2M1BvdnJoT0s3cQ?oc=5",
-      "published": "2026-12-23T16:42:16+08:00",
-      "categories": [
-        "技术车辆"
       ]
     },
     {
@@ -305,141 +429,11 @@
       ]
     },
     {
-      "title": "文远知行Robotaxi首入伦敦市场，拿下中国自动驾驶企业最广测试范围 - 驱动中国",
-      "summary": "文远知行Robotaxi首入伦敦市场，拿下中国自动驾驶企业最广测试范围 &nbsp;&nbsp; 驱动中国",
-      "source": "中国 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xT1dmSm9CV2xoendKazBSaWVzQ0hsQ09DTFlSUHpQNkNybW5jQjk5by01dlhUUkJFSEg1N3dnc241aFJkbElzVmllNVJWZDdmRmc?oc=5",
-      "published": "2026-12-23T15:31:00+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "Uber与WeRide将合作扩至伦敦，数周内启动自动驾驶测试 - 디지털투데이",
-      "summary": "Uber与WeRide将合作扩至伦敦，数周内启动自动驾驶测试 &nbsp;&nbsp; 디지털투데이",
-      "source": "中国 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdHl2VW9BdnI1YjRhRmFLM2JCcFk1cU8yMy1ScXczU2VnMDRCZ2x5UW5LVTFWN0gxRkptUUp3Sk5iY285d3Y1VnRadDZPWUlxSVp4ZzItN3hwcmlaSTZEQnhWRWFuZWFXaUN0b1pfc08tNHd4V1RKNFM0ancyY2RiM3Zoc2pTYTRQamZSRXZyeGxGdzlqMk95dUNWOUdrSzZlU1ZKLS1DMkQtMmtlc29UbTdsNjMtbG02QWNyY0FueHJwMkRrbnF2TGpncnRIQl9qdWZB?oc=5",
-      "published": "2026-12-23T09:52:29+08:00",
-      "categories": [
-        "资本合作",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "Uber与文远知行合作扩展至伦敦 自动驾驶车辆数周内抵达 - www.itsdw.cn",
-      "summary": "Uber与文远知行合作扩展至伦敦 自动驾驶车辆数周内抵达 &nbsp;&nbsp; www.itsdw.cn",
-      "source": "中国 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84YVBpenRId3pjbzlFTjB4eGdYS2FoZmdBZEc1RkJCMl96MEU3aC02T1JMWk5iRXplRW1pbzF2WGU1aTUxTXkyUkVJSUY?oc=5",
-      "published": "2026-12-23T04:25:37+08:00",
-      "categories": [
-        "企业动态",
-        "资本合作",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "文远知行GXR前装量产下线 - 汽车之家",
-      "summary": "文远知行GXR前装量产下线 &nbsp;&nbsp; 汽车之家",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IVnFsMVFaZmVLWDk3STkzTFg3YW41RDJ2VWc5RFQxNlhzQ09SSHM0SWI4WW05THB1V3JwU05KS1hnOE9vVVZlYnlUb3JLbktxalZCbjlBeGNSMmFtMFE?oc=5",
-      "published": "2026-12-22T22:32:50+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "新浪网· - 手机新浪网",
-      "summary": "新浪网· &nbsp;&nbsp; 手机新浪网",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1keWJoR1BWeHRkSU16OE5qbTRtY2NyMjNDZFN3MnE2aEZOWFFmaXA4dFN1NjkzSkswNklRaHZ1UlpWZk5VUVFZUFlxVV9iWmpZTzV3R1RCU3hHVFgybkV0dWRlWQ?oc=5",
-      "published": "2026-12-22T21:14:00+08:00",
-      "categories": [
-        "行业动态"
-      ]
-    },
-    {
-      "title": "实测小鹏悠游Robotaxi：不堆激光雷达，靠VLA 2.0开起来有多丝滑？ - 雷科技",
-      "summary": "实测小鹏悠游Robotaxi：不堆激光雷达，靠VLA 2.0开起来有多丝滑？ &nbsp;&nbsp; 雷科技",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tZElERzV1aGd2THZULTg4QS1UMW52aFZqajhXUmo2ZENQc1lCc2ZCMWtBcVZQLXM4S3U2dm5PclI1X2NsVnFMQ0NlRlhWdw?oc=5",
-      "published": "2026-12-22T20:14:16+08:00",
-      "categories": [
-        "城市运营",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场 - 雷峰网",
-      "summary": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场 &nbsp;&nbsp; 雷峰网",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1scm5qZ0FWZGlRckxfRHdGaGVxTjByNE9oa0MzcVJXYmJ2UkFoOWhGV181Q01fWGNSVmJwLU5YSGpseWRSMHpWc2kzYTRNUmxSel85enJCaHBvcVk1NXdzY0tNTlNqZmhaS2UxSnB1VFk4ZnRLNkR0ekZ3?oc=5",
-      "published": "2026-12-22T18:55:00+08:00",
-      "categories": [
-        "城市运营"
-      ]
-    },
-    {
-      "title": "小鹏Robotaxi正式运营 从量产下线到公众开放仅用7个月 - 东方财富",
-      "summary": "小鹏Robotaxi正式运营 从量产下线到公众开放仅用7个月 &nbsp;&nbsp; 东方财富",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hTTdiTzdvRUoxZXZNSk1RejlRR2hFWERMQUVuN0kyZE4wLXlZc08wbVFWYlRkWktzNDF1N2pvN2VkRFpud0l0WUZJY1RTaXFaZDRYemJycmxjczJMWF95RQ?oc=5",
-      "published": "2026-12-22T17:49:24+08:00",
-      "categories": [
-        "城市运营"
-      ]
-    },
-    {
-      "title": "文远知行右舵Robotaxi GXR已下线 将率先落地中国香港 - 搜狐网",
-      "summary": "文远知行右舵Robotaxi GXR已下线 将率先落地中国香港 &nbsp;&nbsp; 搜狐网",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeG41WTZ5VzZTdS1LNmFBSldVNmFmc0FSRV92VThkTW5kcjJBNmtUSGRxNXNoeU5xUjlPZk5IY2V0WHdaLWVsNWk3YXhCM1BEVjg1OERqZVJyYWQxVUd1MU1ZellLSFpNRWs4eTBReVg5MVp2X0hGZHJNWTFjS1JhWnFCbTltQTZJ?oc=5",
-      "published": "2026-12-22T16:14:38+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "右舵版文远知行Robotaxi GXR近日下线 - 汽车之家",
-      "summary": "右舵版文远知行Robotaxi GXR近日下线 &nbsp;&nbsp; 汽车之家",
-      "source": "文远知行",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41OXhWa1hBcVBzZ2lnWXYwWGc2dGZvaEl3b1UyR1RwQllrOW5tRW5hc1JrNERzZ2h5MGZpcVlzelEwS2lsa0x4Z0MzN3JmQzhMVjUtRGJ5c1lkems?oc=5",
-      "published": "2026-12-22T16:06:07+08:00",
-      "categories": [
-        "城市运营",
-        "企业动态"
-      ]
-    },
-    {
-      "title": "小鹏汽车高管暗示自动驾驶出租车商业化将迎来重大进展，并誓言“赚大钱” - Moomoo",
-      "summary": "小鹏汽车高管暗示自动驾驶出租车商业化将迎来重大进展，并誓言“赚大钱” &nbsp;&nbsp; Moomoo",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUxFLWNPNExNWnI0QXVUSjNLeUJLQW1MSHFrUTFtRjJLemhqQUpnZUZqT3gtcGF4V3EtczF2TFNfY1NTNkdkTTVGQzV1QmpKY2ZydHNZSnBkRzNYRldUYUR3NmVTb1NuZm1qMHFlalF6OVZfcC04d21zMktack94blRaTHpkX1NDU3hxdHM4Qko0c09hUGVXY3pmTl9wTjViZ1VRTWtFQ0xSVGR2OWIzU1RvaXVEZTU1bkd1NXgtMjM?oc=5",
-      "published": "2026-12-22T16:00:00+08:00",
-      "categories": [
-        "城市运营",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "可以打车了！小鹏L4自动驾驶出租车：正式面向公众开放 - 中文科技资讯",
-      "summary": "可以打车了！小鹏L4自动驾驶出租车：正式面向公众开放 &nbsp;&nbsp; 中文科技资讯",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PRUZhUkdSSEtrbkNMY19GazZlYXR0cmVPeXVGWGxlLXRwd0F2WFp4a1R1RUtMNUZ6V25PbnhCYTJWV0lMc1RDU0FsNnBGRzg?oc=5",
-      "published": "2026-12-22T14:46:19+08:00",
-      "categories": [
-        "城市运营",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "官宣一年后终落地！小鹏Robotaxi面向公众开放 行业2028年或迎盈亏平衡窗口 - 财联社电报",
-      "summary": "官宣一年后终落地！小鹏Robotaxi面向公众开放 行业2028年或迎盈亏平衡窗口 &nbsp;&nbsp; 财联社电报",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ndm52SlM5ODI1UHRvM1lsVWc0SUVieXRXZzVCZU8tRnVLUWpIc00tVGxfdmxHaUw2NHNlVmJqOGVZUG9iLXc?oc=5",
-      "published": "2026-12-22T14:22:14+08:00",
+      "title": "Nobody Can Agree On What A Robotaxi Should Look Like - InsideEVs",
+      "summary": "Nobody Can Agree On What A Robotaxi Should Look Like &nbsp;&nbsp; InsideEVs",
+      "source": "海外 Robotaxi",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWNzI0bDJYOHo0d2w2OW5TZXFXTDJTcHZnQm9UazN0QUZDTlk1aEVfN21sN2lDWU55ajdlelZPSk1oc2JULWtWUk1JQ0FFcDR4bVBTN1Q1al9mWEFndmFjTG5uRnFMUDFCdkJzNzhHVlE4b3ZZWFE?oc=5",
+      "published": "2026-12-24T20:15:44+08:00",
       "categories": [
         "城市运营"
       ]
