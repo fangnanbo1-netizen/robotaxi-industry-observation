@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-28",
+    "file": "data/daily-2026-12-28.json",
+    "items": 9,
+    "updated_at": "2026-12-28T14:11:20.726602+08:00"
+  },
+  {
     "date": "2026-12-27",
     "file": "data/daily-2026-12-27.json",
     "items": 11,
