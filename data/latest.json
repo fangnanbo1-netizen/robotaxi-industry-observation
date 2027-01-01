@@ -1,10 +1,65 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T14:08:03.082562+08:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T14:42:08.052568+08:00",
   "timezone": "Asia/Shanghai",
-  "total_items": 17,
+  "total_items": 15,
   "china_priority": true,
   "items": [
+    {
+      "title": "第三方智驾方案关注度升温 文远知行WRD 3.0累计交付超10万套 - 驱动之家",
+      "summary": "第三方智驾方案关注度升温 文远知行WRD 3.0累计交付超10万套 &nbsp;&nbsp; 驱动之家",
+      "source": "文远知行",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81OFdpd0lNcW1zRUxndFl3TDhEcjZnMkRHckNEcmJYNDlyNkozTWpaRGYxZ0NDN1Y3OGNDQWdRbW1ZN1QyNGFJQWg0eTc1b0VZYkJMYzB6ckI?oc=5",
+      "published": "2026-12-31T17:00:00+08:00",
+      "categories": [
+        "企业动态"
+      ]
+    },
+    {
+      "title": "社交平台评价文远知行L4海外落地，Robotaxi单季收入首次突破1亿元 - 搜狐网",
+      "summary": "社交平台评价文远知行L4海外落地，Robotaxi单季收入首次突破1亿元 &nbsp;&nbsp; 搜狐网",
+      "source": "文远知行",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmplRFlBS3NJbExXei1MZS1uQm1CY28wWDVMdG9wY3JFV3ZrV0I3OVpTeUFEWHBrYl9Ec05FdzgyZk45UVlQSFBmcFg5ZlNLS3pHZUVNX0JqaWlra0JBSy1GbjRGOUtINlZlMXgySDNCSnZ6d3ZrNW1UeFYxS0RmOXlaR0VJOXI1?oc=5",
+      "published": "2026-12-31T16:57:24+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "文远知行：首款前装量产右舵Robotaxi GXR正式下线 - 汽车之家",
+      "summary": "文远知行：首款前装量产右舵Robotaxi GXR正式下线 &nbsp;&nbsp; 汽车之家",
+      "source": "文远知行",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CWXlET2FRcWxRZFZoV3VJMm9vQTMwclpsdTlKR2VxSzg0RzZzZmw4SjFaQkpIeXZOeGFiVXRLTXZ5aW56WTFXQmlQVU9UQ05NcnRoV2JfNFNpcXdyTmc?oc=5",
+      "published": "2026-12-31T13:42:39+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态"
+      ]
+    },
+    {
+      "title": "广州Robotaxi实测体验 含滴滴等品牌车辆测评 - 微博",
+      "summary": "广州Robotaxi实测体验 含滴滴等品牌车辆测评 &nbsp;&nbsp; 微博",
+      "source": "滴滴 自动驾驶",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BY0RETF9MT2dlUE1fMWNzeGx1MURDaTBQemtsb2gwb3VsTjRLYnkxSDMxcWhLSVNxMTRFQXhrbkxHcDJLczZGVmMtam5hbm95Mm9mcGlqUk15cTA4YVEtQl9oUWpzaGI4eEFB?oc=5",
+      "published": "2026-12-31T07:47:22+08:00",
+      "categories": [
+        "城市运营",
+        "企业动态",
+        "技术车辆"
+      ]
+    },
+    {
+      "title": "新浪自动驾驶热点小时报丨2026年12月31日00时_今日实时自动驾驶热点速递 - 新浪网",
+      "summary": "新浪自动驾驶热点小时报丨2026年12月31日00时_今日实时自动驾驶热点速递 &nbsp;&nbsp; 新浪网",
+      "source": "中国 自动驾驶出租车",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IWUtMQ0E2MzBJVjRfLXhGYmJYbENScFdfVGJJSngwUlpzX2FpX1YxUUx2bjRjemhFblVIOHBsd09iQ0xlekUya09WRWZxYzFPaUhLVEc3M2RZNVVCTjcwa3ZmUFN5Z0VnamR2ZEhIVzYxdUJmdk4wQnJvSlFENDg?oc=5",
+      "published": "2026-12-31T00:00:00+08:00",
+      "categories": [
+        "技术车辆"
+      ]
+    },
     {
       "title": "奇瑞发布无人出租车战略 计划2030年海外部署10万辆 - 汽车之家",
       "summary": "奇瑞发布无人出租车战略 计划2030年海外部署10万辆 &nbsp;&nbsp; 汽车之家",
@@ -48,24 +103,14 @@
       ]
     },
     {
-      "title": "特斯拉Robotaxi车队累计自动驾驶里程突破2000万英里，27天实现翻倍 - 凤凰网科技",
-      "summary": "特斯拉Robotaxi车队累计自动驾驶里程突破2000万英里，27天实现翻倍 &nbsp;&nbsp; 凤凰网科技",
+      "title": "特斯拉Robotaxi车队累计自动驾驶里程突破2000万英里，27天实现翻倍 - 搜狐网",
+      "summary": "特斯拉Robotaxi车队累计自动驾驶里程突破2000万英里，27天实现翻倍 &nbsp;&nbsp; 搜狐网",
       "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MeWlhLTFUYVdNd1l3ekhUU3Fla1dGMG1CcjloV3RUMDF4X2FTVmRSSjFoaVJsTFZmTElQenJZd29MSndlZVAxYVRld1g?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BM0FyVVZxbDZzazh5a1l3V19aNjZJRTV1WVh1cjJsSFNJRHNQdEM5d2pqWnVwOVlUdmpfTUVZUE5lLUJZZ1NCbW5EdWhtM0cyV3c?oc=5",
       "published": "2026-12-30T19:37:53+08:00",
       "categories": [
         "城市运营",
         "技术车辆"
-      ]
-    },
-    {
-      "title": "Robotaxi拐点来了？还得算总账 - 新浪财经",
-      "summary": "Robotaxi拐点来了？还得算总账 &nbsp;&nbsp; 新浪财经",
-      "source": "小马智行",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhMkdXQnlMNGVWZTJMSmNXaG9KckFxVUVRRTd3UnctNlRrbEppRDh2UlVFSVhubnFfUnhFY29JdklueW9wNndHVnBrLWZGRW93WE5MVUp0OUJYM1VrZWJlRWxpcGt5VXNaYTM2VURsa1JXQnItenc?oc=5",
-      "published": "2026-12-30T18:36:46+08:00",
-      "categories": [
-        "城市运营"
       ]
     },
     {
@@ -76,57 +121,6 @@
       "published": "2026-12-30T17:00:43+08:00",
       "categories": [
         "技术车辆"
-      ]
-    },
-    {
-      "title": "特斯拉申请美国加州无人驾驶汽车测试许可 - 盖世汽车",
-      "summary": "特斯拉申请美国加州无人驾驶汽车测试许可 &nbsp;&nbsp; 盖世汽车",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54b25PcTRJcVdyLWY5ZFNVc2FKWUtSZk52RGJNUFhvTFBJckIxUVFLTnBPLXpGa2RsQWE3a2lBckN0SW5MckN6Z1NtdE1yVnhp?oc=5",
-      "published": "2026-12-30T11:10:53+08:00",
-      "categories": [
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "科创板 - chinastarmarket.cn",
-      "summary": "科创板 &nbsp;&nbsp; chinastarmarket.cn",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0UVVma2x0V3hEb0xQeXR5bUVoYVlmU1ZRa3AzVU4wWVh1a0VDRVktQkdNY2JudmFpT0RQMHc0NVU0c2FmSHFsOWM3RlBfVFR4dHdUU3h5YUw?oc=5",
-      "published": "2026-12-29T17:51:02+08:00",
-      "categories": [
-        "行业动态"
-      ]
-    },
-    {
-      "title": "特斯拉在美国有无人驾驶出租车吗？答案是已有正式运营服务，Cybercab落地奥斯汀+FAQ - 新浪网",
-      "summary": "特斯拉在美国有无人驾驶出租车吗？答案是已有正式运营服务，Cybercab落地奥斯汀+FAQ &nbsp;&nbsp; 新浪网",
-      "source": "中国 自动驾驶出租车",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02V2dLTVZfQk9SS2pfejYyX25mVEVKUmM4VUdkUm5BZXU1TWFnSFdxemh0LXhHUEtUT3RMUWpuVXBsbEpBUUpnU21SdnM5alNwMVJRZDBxbVZBSVdERUJj?oc=5",
-      "published": "2026-12-29T17:10:35+08:00",
-      "categories": [
-        "城市运营",
-        "技术车辆"
-      ]
-    },
-    {
-      "title": "智驾收费时代，萝卜快跑仍在等待助推器 - Jiemian.com",
-      "summary": "智驾收费时代，萝卜快跑仍在等待助推器 &nbsp;&nbsp; Jiemian.com",
-      "source": "百度 Apollo Go",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yS1dTcUhlbjY1bjRJMzdaeHYzZ0o2Z1NnbURDdjRSSTB4TnU0T1pydlRwRXh3X3BVRWZyMm9MOHdfemIxRFlQNnBrY2pQYlNjYkhramxR?oc=5",
-      "published": "2026-12-29T16:58:06+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "中国Robotaxi西进阿布扎比 - Jiemian.com",
-      "summary": "中国Robotaxi西进阿布扎比 &nbsp;&nbsp; Jiemian.com",
-      "source": "中国 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zUm45dE5rWG5TZm1wZ0JwaEM5LXJjRTUxdmo1NWg4dTZULTVUQkI3T3BaSE9zLVFEYjVLWUM4dzAtaThxTjJZLXVMaXI4YU5wUjVnYUhhb2s?oc=5",
-      "published": "2026-12-29T14:17:34+08:00",
-      "categories": [
-        "城市运营"
       ]
     },
     {
@@ -166,16 +160,6 @@
       "source": "海外 Robotaxi",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0RrTGw4dHZlVGU3U0NIUXFxQjRKa044aGVpa0RJUG85by0ybmdhM2JGS2V2RUM5YnNOUlFyUnJsQVJyYm1aOFpXTlNHeGE1MTdoWVVid0lGa1U5T1dqbkthRTVUNlpzNUN4ZHNRTUdtVEFRZGtXX2JacVY5MUU4bUNQdFFBcXRqSEtwZXc3eDdZRUs4S1pkdUhR?oc=5",
       "published": "2026-12-30T21:10:42+08:00",
-      "categories": [
-        "企业动态"
-      ]
-    },
-    {
-      "title": "Avride, Tesla, Waymo, Zoox report new crashes to federal regulators - Austin American-Statesman",
-      "summary": "Avride, Tesla, Waymo, Zoox report new crashes to federal regulators &nbsp;&nbsp; Austin American-Statesman",
-      "source": "海外 Robotaxi",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY2Z1OUtCbnlMZ3pRSUd2SVozNmtLX1U1ZkhGRjlGNTBHdjFpYml3ZHFUOXJpY0RzNWNlbFp2UDYxZ3BRdkZ1YURsTE5ZazNYc1d0X3Bna3FwUjJyVzhLcXJ2QVJpUC1MbllTdUxVSXJEMjAzMG1vU1cyRHQ5NVdSQk41VThtdUdEUWc?oc=5",
-      "published": "2026-12-30T02:47:45+08:00",
       "categories": [
         "企业动态"
       ]
